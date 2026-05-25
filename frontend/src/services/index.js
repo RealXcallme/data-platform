@@ -1,0 +1,10 @@
+// 按业务域拆分的 service 模块
+// 页面 import: import { xxxService } from '@/services'
+export { authService } from './auth'
+export { dataSourceService } from './datasource'
+export { syncTaskService } from './sync'
+export { etlService } from './etl'
+export { runService } from './runtime'
+export { analyticsService } from './analytics'
+export { workspaceService } from './workspace'
+export { auditService } from './audit'

@@ -1,0 +1,1167 @@
+2026-05-25 07:52:51 | INFO     | django.utils.autoreload | 56 | 126210603365184 | Watching for file changes with StatReloader
+2026-05-25 07:52:52 | INFO     | django.utils.autoreload | 34436 | 29688 | Watching for file changes with StatReloader
+2026-05-25 07:53:16 | INFO     | django.utils.autoreload | 34436 | 29688 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 07:53:16 | INFO     | django.utils.autoreload | 31764 | 32348 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 07:53:17 | INFO     | django.utils.autoreload | 56 | 126210603365184 | /app/config/settings.py changed, reloading.
+2026-05-25 07:54:12 | INFO     | django.utils.autoreload | 30788 | 32512 | Watching for file changes with StatReloader
+2026-05-25 07:54:37 | INFO     | django.server        | 30788 | 36604 | "GET /api/v1/monitoring/system/heartbeat HTTP/1.1" 200 251
+2026-05-25 07:54:37 | INFO     | django.server        | 30788 | 36636 | "GET /api/v1/announcements/list HTTP/1.1" 200 164
+2026-05-25 07:59:18 | INFO     | django.utils.autoreload | 29296 | 18216 | Watching for file changes with StatReloader
+2026-05-25 08:00:02 | WARNING  | django.request       | 29296 | 19612 | Not Found: /
+2026-05-25 08:00:02 | WARNING  | django.server        | 29296 | 19612 | "GET / HTTP/1.1" 404 4213
+2026-05-25 08:00:02 | WARNING  | django.request       | 29296 | 19612 | Not Found: /favicon.ico
+2026-05-25 08:00:02 | WARNING  | django.server        | 29296 | 19612 | "GET /favicon.ico HTTP/1.1" 404 4264
+2026-05-25 08:48:15 | WARNING  | django.request       | 9 | 139577893212992 | Not Found: /api/auth/register
+2026-05-25 08:54:42 | INFO     | django.utils.autoreload | 29252 | 29444 | Watching for file changes with StatReloader
+2026-05-25 08:56:54 | WARNING  | django.request       | 9 | 124233479897920 | Not Found: /api/
+2026-05-25 09:09:19 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:09:20 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/v1/admin/roles
+2026-05-25 09:09:25 | WARNING  | django.request       | 9 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:09:39 | WARNING  | django.request       | 11 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:09:41 | WARNING  | django.request       | 10 | 127084370285376 | Not Found: /api/v1/admin/roles
+2026-05-25 09:09:42 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:09:44 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:09:46 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/v1/admin/roles
+2026-05-25 09:09:48 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/v1/admin/roles
+2026-05-25 09:13:59 | WARNING  | django.request       | 11 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:14:01 | WARNING  | django.request       | 9 | 127084370285376 | Not Found: /api/v1/admin/roles
+2026-05-25 09:15:19 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:15:21 | WARNING  | django.request       | 10 | 127084370285376 | Not Found: /api/v1/admin/roles
+2026-05-25 09:19:30 | WARNING  | django.request       | 9 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:19:31 | WARNING  | django.request       | 8 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 09:19:32 | WARNING  | django.request       | 10 | 127084370285376 | Not Found: /api/orchestration/workflows
+2026-05-25 12:29:13 | WARNING  | django.request       | 12 | 130589760922432 | Not Found: /api/collaboration/announcements
+2026-05-25 16:25:51 | WARNING  | django.request       | 12 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:27:17 | WARNING  | django.request       | 11 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:27:18 | WARNING  | django.request       | 9 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:27:19 | WARNING  | django.request       | 12 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:27:19 | WARNING  | django.request       | 12 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:27:21 | WARNING  | django.request       | 12 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:27:23 | WARNING  | django.request       | 10 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:33:33 | WARNING  | django.request       | 9 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:33:34 | WARNING  | django.request       | 9 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:33:47 | WARNING  | django.request       | 9 | 124854863389504 | Not Found: /api/v1/auth/login/
+2026-05-25 16:51:40 | INFO     | django.utils.autoreload | 34356 | 21808 | Watching for file changes with StatReloader
+2026-05-25 16:51:58 | INFO     | django.server        | 34356 | 38724 | "GET /api/v1/datasources/ HTTP/1.1" 200 141
+2026-05-25 16:51:58 | INFO     | django.server        | 34356 | 28820 | "POST /api/v1/datasources/ HTTP/1.1" 200 192
+2026-05-25 16:52:27 | INFO     | django.utils.autoreload | 34356 | 21808 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 16:52:27 | INFO     | django.utils.autoreload | 44728 | 46144 | Watching for file changes with StatReloader
+2026-05-25 16:52:32 | INFO     | django.utils.autoreload | 44728 | 46144 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 16:52:32 | INFO     | django.utils.autoreload | 9912 | 30248 | Watching for file changes with StatReloader
+2026-05-25 16:52:58 | INFO     | django.server        | 9912 | 31400 | "POST /api/v1/datasources/ HTTP/1.1" 200 390
+2026-05-25 16:52:58 | INFO     | django.server        | 9912 | 43524 | "POST /api/v1/datasources/ HTTP/1.1" 200 408
+2026-05-25 16:53:09 | INFO     | django.server        | 9912 | 42600 | "GET /api/v1/datasources/?search=MySQL&page=1&page_size=10 HTTP/1.1" 200 731
+2026-05-25 16:53:09 | INFO     | django.server        | 9912 | 27300 | "GET /api/v1/datasources/1/ HTTP/1.1" 200 373
+2026-05-25 16:53:09 | INFO     | django.server        | 9912 | 7956 | "PUT /api/v1/datasources/1/ HTTP/1.1" 200 398
+2026-05-25 16:53:09 | INFO     | django.server        | 9912 | 41564 | "POST /api/v1/datasources/1/test/ HTTP/1.1" 200 331
+2026-05-25 16:53:09 | INFO     | django.server        | 9912 | 6696 | "GET /api/v1/datasources/health/ HTTP/1.1" 200 387
+2026-05-25 16:53:09 | INFO     | django.server        | 9912 | 12928 | "DELETE /api/v1/datasources/2/ HTTP/1.1" 200 107
+2026-05-25 16:53:09 | INFO     | django.server        | 9912 | 43672 | "GET /api/v1/datasources/ HTTP/1.1" 200 434
+2026-05-25 17:03:01 | INFO     | django.server        | 9912 | 35292 | "GET /api/v1/datasources/?page=1&page_size=3 HTTP/1.1" 200 433
+2026-05-25 17:13:50 | INFO     | django.utils.autoreload | 9912 | 30248 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 17:13:51 | INFO     | django.utils.autoreload | 20792 | 28968 | Watching for file changes with StatReloader
+2026-05-25 17:13:55 | INFO     | django.utils.autoreload | 20792 | 28968 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 17:13:56 | INFO     | django.utils.autoreload | 43756 | 14836 | Watching for file changes with StatReloader
+2026-05-25 17:14:21 | INFO     | django.utils.autoreload | 42088 | 7152 | Watching for file changes with StatReloader
+2026-05-25 17:14:34 | INFO     | django.server        | 43756 | 43428 | "POST /api/v1/datasources/ HTTP/1.1" 200 385
+2026-05-25 17:14:34 | INFO     | django.server        | 43756 | 38992 | "GET /api/v1/sync-tasks/ HTTP/1.1" 200 141
+2026-05-25 17:14:53 | INFO     | django.server        | 43756 | 45504 | "POST /api/v1/sync-tasks/ HTTP/1.1" 201 522
+2026-05-25 17:14:53 | WARNING  | django.request       | 43756 | 39304 | Bad Request: /api/v1/sync-tasks/
+2026-05-25 17:14:53 | WARNING  | django.server        | 43756 | 39304 | "POST /api/v1/sync-tasks/ HTTP/1.1" 400 232
+2026-05-25 17:14:53 | INFO     | django.server        | 43756 | 42352 | "POST /api/v1/sync-tasks/ HTTP/1.1" 201 557
+2026-05-25 17:14:53 | WARNING  | django.request       | 43756 | 46616 | Bad Request: /api/v1/sync-tasks/
+2026-05-25 17:14:53 | WARNING  | django.server        | 43756 | 46616 | "POST /api/v1/sync-tasks/ HTTP/1.1" 400 217
+2026-05-25 17:15:19 | INFO     | django.server        | 43756 | 38104 | "GET /api/v1/sync-tasks/1/ HTTP/1.1" 200 505
+2026-05-25 17:15:19 | INFO     | django.server        | 43756 | 39860 | "PUT /api/v1/sync-tasks/1/ HTTP/1.1" 200 526
+2026-05-25 17:15:19 | INFO     | django.server        | 43756 | 44656 | "POST /api/v1/sync-tasks/1/enable/ HTTP/1.1" 200 521
+2026-05-25 17:15:19 | INFO     | django.server        | 43756 | 38072 | "POST /api/v1/sync-tasks/1/disable/ HTTP/1.1" 200 520
+2026-05-25 17:15:19 | INFO     | django.server        | 43756 | 39992 | "POST /api/v1/sync-tasks/1/execute/ HTTP/1.1" 200 319
+2026-05-25 17:15:19 | INFO     | django.server        | 43756 | 38740 | "GET /api/v1/sync-tasks/1/history/ HTTP/1.1" 200 314
+2026-05-25 17:15:20 | INFO     | django.server        | 43756 | 46764 | "GET /api/v1/sync-tasks/?mode=incremental HTTP/1.1" 200 593
+2026-05-25 17:15:34 | INFO     | django.server        | 43756 | 35360 | "GET /api/v1/sync-tasks/ HTTP/1.1" 200 1047
+2026-05-25 17:15:34 | INFO     | django.server        | 43756 | 10644 | "DELETE /api/v1/datasources/3/ HTTP/1.1" 200 107
+2026-05-25 17:15:34 | INFO     | django.server        | 43756 | 42880 | "GET /api/v1/sync-tasks/ HTTP/1.1" 200 141
+2026-05-25 17:15:34 | WARNING  | django.request       | 43756 | 32900 | Not Found: /api/v1/sync-tasks/1/
+2026-05-25 17:15:34 | WARNING  | django.server        | 43756 | 32900 | "GET /api/v1/sync-tasks/1/ HTTP/1.1" 404 127
+2026-05-25 17:27:31 | INFO     | django.utils.autoreload | 43756 | 14836 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 17:27:31 | INFO     | django.utils.autoreload | 27488 | 2540 | Watching for file changes with StatReloader
+2026-05-25 17:27:31 | INFO     | django.utils.autoreload | 42088 | 7152 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 17:27:31 | INFO     | django.utils.autoreload | 46128 | 43500 | Watching for file changes with StatReloader
+2026-05-25 17:28:02 | INFO     | django.utils.autoreload | 1864 | 42048 | Watching for file changes with StatReloader
+2026-05-25 17:28:05 | INFO     | django.server        | 27488 | 36372 | "POST /api/v1/datasources/ HTTP/1.1" 200 365
+2026-05-25 17:28:05 | INFO     | django.server        | 27488 | 30580 | "POST /api/v1/sync-tasks/ HTTP/1.1" 201 516
+2026-05-25 17:28:05 | INFO     | django.server        | 27488 | 44068 | "POST /api/v1/sync-tasks/3/execute/ HTTP/1.1" 200 310
+2026-05-25 17:28:05 | INFO     | django.server        | 27488 | 35208 | "POST /api/v1/sync-tasks/3/execute/ HTTP/1.1" 200 311
+2026-05-25 17:28:05 | INFO     | django.server        | 27488 | 5896 | "POST /api/v1/sync-tasks/3/execute/ HTTP/1.1" 200 310
+2026-05-25 17:28:05 | INFO     | django.server        | 27488 | 33664 | "GET /api/v1/executions/?page=1&page_size=10 HTTP/1.1" 200 1464
+2026-05-25 17:28:27 | INFO     | django.server        | 27488 | 25576 | "GET /api/v1/executions/stats/ HTTP/1.1" 200 1588
+2026-05-25 17:28:27 | INFO     | django.server        | 27488 | 8364 | "GET /api/v1/executions/trends/?days=7 HTTP/1.1" 200 551
+2026-05-25 17:28:28 | INFO     | django.server        | 27488 | 24412 | "GET /api/v1/executions/?status=failed HTTP/1.1" 200 479
+2026-05-25 17:28:28 | INFO     | django.server        | 27488 | 37364 | "GET /api/v1/executions/?start_date=2026-05-25&end_date=2026-05-26 HTTP/1.1" 200 1464
+2026-05-25 17:42:43 | INFO     | django.utils.autoreload | 27488 | 2540 | E:\002project\007programe\002data\backend\auth_api\views.py changed, reloading.
+2026-05-25 17:42:43 | INFO     | django.utils.autoreload | 46128 | 43500 | E:\002project\007programe\002data\backend\auth_api\views.py changed, reloading.
+2026-05-25 17:42:43 | INFO     | django.utils.autoreload | 1864 | 42048 | E:\002project\007programe\002data\backend\auth_api\views.py changed, reloading.
+2026-05-25 17:42:43 | INFO     | django.utils.autoreload | 30124 | 31932 | Watching for file changes with StatReloader
+2026-05-25 17:42:43 | INFO     | django.utils.autoreload | 28268 | 34168 | Watching for file changes with StatReloader
+2026-05-25 17:42:43 | INFO     | django.utils.autoreload | 45384 | 35176 | Watching for file changes with StatReloader
+2026-05-25 17:42:56 | INFO     | django.utils.autoreload | 30124 | 31932 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 17:42:56 | INFO     | django.utils.autoreload | 28268 | 34168 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 17:42:56 | INFO     | django.utils.autoreload | 45384 | 35176 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 17:42:56 | INFO     | django.utils.autoreload | 44972 | 35720 | Watching for file changes with StatReloader
+2026-05-25 17:42:56 | INFO     | django.utils.autoreload | 13640 | 40796 | Watching for file changes with StatReloader
+2026-05-25 17:42:56 | INFO     | django.utils.autoreload | 46928 | 32968 | Watching for file changes with StatReloader
+2026-05-25 17:43:11 | INFO     | django.utils.autoreload | 44972 | 35720 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 17:43:11 | INFO     | django.utils.autoreload | 13640 | 40796 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 17:43:11 | INFO     | django.utils.autoreload | 46928 | 32968 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 17:43:11 | INFO     | django.utils.autoreload | 12616 | 34388 | Watching for file changes with StatReloader
+2026-05-25 17:43:12 | INFO     | django.utils.autoreload | 44284 | 39212 | Watching for file changes with StatReloader
+2026-05-25 17:43:12 | INFO     | django.utils.autoreload | 26660 | 40684 | Watching for file changes with StatReloader
+2026-05-25 17:43:25 | INFO     | django.utils.autoreload | 12616 | 34388 | E:\002project\007programe\002data\backend\sync\execution_views.py changed, reloading.
+2026-05-25 17:43:26 | INFO     | django.utils.autoreload | 32288 | 45864 | Watching for file changes with StatReloader
+2026-05-25 17:43:26 | INFO     | django.utils.autoreload | 44284 | 39212 | E:\002project\007programe\002data\backend\sync\execution_views.py changed, reloading.
+2026-05-25 17:43:26 | INFO     | django.utils.autoreload | 26660 | 40684 | E:\002project\007programe\002data\backend\sync\execution_views.py changed, reloading.
+2026-05-25 17:43:26 | INFO     | django.utils.autoreload | 22036 | 45992 | Watching for file changes with StatReloader
+2026-05-25 17:43:26 | INFO     | django.utils.autoreload | 41136 | 12392 | Watching for file changes with StatReloader
+2026-05-25 17:54:49 | INFO     | django.utils.autoreload | 4076 | 9228 | Watching for file changes with StatReloader
+2026-05-25 17:54:52 | WARNING  | django.request       | 32288 | 5408 | Unauthorized: /api/v1/auth/login/
+2026-05-25 17:54:52 | WARNING  | django.server        | 32288 | 5408 | "POST /api/v1/auth/login/ HTTP/1.1" 401 184
+2026-05-25 17:54:52 | INFO     | django.server        | 32288 | 7196 | "GET /api/v1/datasources/ HTTP/1.1" 200 696
+2026-05-25 17:54:52 | INFO     | django.server        | 32288 | 29300 | "GET /api/v1/sync-tasks/ HTTP/1.1" 200 583
+2026-05-25 17:54:52 | INFO     | django.server        | 32288 | 20232 | "GET /api/v1/executions/stats/ HTTP/1.1" 200 1588
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 4076 | 9228 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 32288 | 45864 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 41136 | 12392 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 22036 | 45992 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 11440 | 548 | Watching for file changes with StatReloader
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 2624 | 39796 | Watching for file changes with StatReloader
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 11372 | 18340 | Watching for file changes with StatReloader
+2026-05-25 17:59:18 | INFO     | django.utils.autoreload | 44044 | 18288 | Watching for file changes with StatReloader
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 2624 | 39796 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 44044 | 18288 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 11372 | 18340 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 11440 | 548 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 14056 | 31448 | Watching for file changes with StatReloader
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 23820 | 20876 | Watching for file changes with StatReloader
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 42644 | 23132 | Watching for file changes with StatReloader
+2026-05-25 17:59:23 | INFO     | django.utils.autoreload | 24324 | 42308 | Watching for file changes with StatReloader
+2026-05-25 17:59:48 | INFO     | django.utils.autoreload | 38664 | 17644 | Watching for file changes with StatReloader
+2026-05-25 17:59:50 | INFO     | django.server        | 23820 | 45928 | "POST /api/v1/etl-flows/ HTTP/1.1" 201 378
+2026-05-25 17:59:50 | INFO     | django.server        | 23820 | 7788 | "POST /api/v1/etl-flows/ HTTP/1.1" 201 567
+2026-05-25 18:00:02 | INFO     | django.server        | 23820 | 29464 | "GET /api/v1/etl-flows/ HTTP/1.1" 200 547
+2026-05-25 18:00:02 | INFO     | django.server        | 23820 | 11660 | "GET /api/v1/etl-flows/2/ HTTP/1.1" 200 550
+2026-05-25 18:00:02 | INFO     | django.server        | 23820 | 39016 | "PUT /api/v1/etl-flows/1/ HTTP/1.1" 200 469
+2026-05-25 18:00:17 | INFO     | django.server        | 23820 | 31896 | "POST /api/v1/etl-flows/2/validate/ HTTP/1.1" 200 151
+2026-05-25 18:00:17 | INFO     | django.server        | 23820 | 44600 | "POST /api/v1/etl-flows/1/validate/ HTTP/1.1" 200 299
+2026-05-25 18:00:17 | INFO     | django.server        | 23820 | 8396 | "PUT /api/v1/etl-flows/1/ HTTP/1.1" 200 469
+2026-05-25 18:00:17 | INFO     | django.server        | 23820 | 28820 | "POST /api/v1/etl-flows/1/validate/ HTTP/1.1" 200 299
+2026-05-25 18:00:17 | INFO     | django.server        | 23820 | 40608 | "POST /api/v1/etl-flows/ HTTP/1.1" 201 505
+2026-05-25 18:00:17 | INFO     | django.server        | 23820 | 46616 | "GET /api/v1/etl-flows/ HTTP/1.1" 200 719
+2026-05-25 18:00:17 | INFO     | django.server        | 23820 | 21884 | "POST /api/v1/etl-flows/3/validate/ HTTP/1.1" 200 259
+2026-05-25 18:00:18 | INFO     | django.server        | 23820 | 18056 | "DELETE /api/v1/etl-flows/1/ HTTP/1.1" 200 107
+2026-05-25 18:00:18 | INFO     | django.server        | 23820 | 46484 | "GET /api/v1/etl-flows/ HTTP/1.1" 200 484
+2026-05-25 19:51:33 | INFO     | django.utils.autoreload | 24324 | 42308 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 19:51:33 | INFO     | django.utils.autoreload | 14056 | 31448 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 19:51:34 | INFO     | django.utils.autoreload | 38664 | 17644 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 19:51:34 | INFO     | django.utils.autoreload | 23820 | 20876 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 19:51:34 | INFO     | django.utils.autoreload | 42644 | 23132 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 19:51:34 | INFO     | django.utils.autoreload | 25252 | 43380 | Watching for file changes with StatReloader
+2026-05-25 19:51:34 | INFO     | django.utils.autoreload | 45656 | 26020 | Watching for file changes with StatReloader
+2026-05-25 19:51:34 | INFO     | django.utils.autoreload | 30652 | 39212 | Watching for file changes with StatReloader
+2026-05-25 19:51:34 | INFO     | django.utils.autoreload | 43696 | 31208 | Watching for file changes with StatReloader
+2026-05-25 19:52:24 | INFO     | django.utils.autoreload | 43696 | 31208 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:24 | INFO     | django.utils.autoreload | 30652 | 39212 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:24 | INFO     | django.utils.autoreload | 45656 | 26020 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:25 | INFO     | django.utils.autoreload | 43260 | 29472 | Watching for file changes with StatReloader
+2026-05-25 19:52:25 | INFO     | django.utils.autoreload | 13816 | 21808 | Watching for file changes with StatReloader
+2026-05-25 19:52:25 | INFO     | django.utils.autoreload | 29796 | 20244 | Watching for file changes with StatReloader
+2026-05-25 19:52:25 | INFO     | django.utils.autoreload | 46984 | 31388 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:25 | INFO     | django.utils.autoreload | 25252 | 43380 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:26 | INFO     | django.utils.autoreload | 29424 | 42500 | Watching for file changes with StatReloader
+2026-05-25 19:52:26 | INFO     | django.utils.autoreload | 9912 | 1248 | Watching for file changes with StatReloader
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 13816 | 21808 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 43260 | 29472 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 29796 | 20244 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 45128 | 10780 | Watching for file changes with StatReloader
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 7260 | 18292 | Watching for file changes with StatReloader
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 44780 | 8404 | Watching for file changes with StatReloader
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 29424 | 42500 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:40 | INFO     | django.utils.autoreload | 9912 | 1248 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 19:52:41 | INFO     | django.utils.autoreload | 44916 | 15780 | Watching for file changes with StatReloader
+2026-05-25 19:52:41 | INFO     | django.utils.autoreload | 7760 | 16176 | Watching for file changes with StatReloader
+2026-05-25 19:53:28 | INFO     | django.utils.autoreload | 31668 | 21124 | Watching for file changes with StatReloader
+2026-05-25 19:53:31 | INFO     | django.server        | 45128 | 10420 | "POST /api/v1/etl-flows/ HTTP/1.1" 201 721
+2026-05-25 19:53:31 | INFO     | django.server        | 45128 | 35460 | "POST /api/v1/etl-flows/4/run/ HTTP/1.1" 200 1834
+2026-05-25 19:53:54 | WARNING  | django.request       | 45128 | 43652 | Not Found: /api/v1/etl-flows//
+2026-05-25 19:53:54 | WARNING  | django.server        | 45128 | 43652 | "PUT /api/v1/etl-flows// HTTP/1.1" 404 9336
+2026-05-25 19:53:54 | WARNING  | django.request       | 45128 | 7960 | Not Found: /api/v1/etl-flows//run/
+2026-05-25 19:53:54 | WARNING  | django.server        | 45128 | 7960 | "POST /api/v1/etl-flows//run/ HTTP/1.1" 404 9349
+2026-05-25 19:53:54 | WARNING  | django.request       | 45128 | 36320 | Not Found: /api/v1/etl-flows//runs/
+2026-05-25 19:53:54 | WARNING  | django.server        | 45128 | 36320 | "GET /api/v1/etl-flows//runs/ HTTP/1.1" 404 9351
+2026-05-25 19:53:54 | WARNING  | django.request       | 45128 | 46632 | Not Found: /api/v1/etl-runs//
+2026-05-25 19:53:54 | WARNING  | django.server        | 45128 | 46632 | "GET /api/v1/etl-runs// HTTP/1.1" 404 8614
+2026-05-25 19:53:54 | WARNING  | django.request       | 45128 | 3464 | Not Found: /api/v1/etl-runs//graph/
+2026-05-25 19:53:54 | WARNING  | django.server        | 45128 | 3464 | "GET /api/v1/etl-runs//graph/ HTTP/1.1" 404 8632
+2026-05-25 19:53:54 | WARNING  | django.request       | 45128 | 30088 | Not Found: /api/v1/etl-flows//runs/
+2026-05-25 19:53:54 | WARNING  | django.server        | 45128 | 30088 | "GET /api/v1/etl-flows//runs/ HTTP/1.1" 404 9351
+2026-05-25 19:53:54 | INFO     | django.server        | 45128 | 6780 | "POST /api/v1/etl-flows/ HTTP/1.1" 201 312
+2026-05-25 19:53:55 | INFO     | django.server        | 45128 | 29516 | "GET /api/v1/etl-flows/ HTTP/1.1" 200 823
+2026-05-25 19:53:55 | WARNING  | django.request       | 45128 | 31660 | Not Found: /api/v1/etl-runs/1/run/
+2026-05-25 19:53:55 | WARNING  | django.server        | 45128 | 31660 | "POST /api/v1/etl-runs/1/run/ HTTP/1.1" 404 8630
+2026-05-25 19:53:55 | WARNING  | django.request       | 45128 | 30452 | Bad Request: /api/v1/etl-flows/5/run/
+2026-05-25 19:53:55 | WARNING  | django.server        | 45128 | 30452 | "POST /api/v1/etl-flows/5/run/ HTTP/1.1" 400 157
+2026-05-25 19:54:23 | INFO     | django.utils.autoreload | 45636 | 40268 | Watching for file changes with StatReloader
+2026-05-25 19:54:25 | INFO     | django.server        | 45128 | 44668 | "PUT /api/v1/etl-flows/4/ HTTP/1.1" 200 697
+2026-05-25 19:54:25 | INFO     | django.server        | 45128 | 30704 | "POST /api/v1/etl-flows/4/run/ HTTP/1.1" 200 1859
+2026-05-25 19:54:25 | INFO     | django.server        | 45128 | 6520 | "GET /api/v1/etl-flows/4/runs/ HTTP/1.1" 200 840
+2026-05-25 19:54:25 | INFO     | django.server        | 45128 | 37948 | "GET /api/v1/etl-runs/2/ HTTP/1.1" 200 1842
+2026-05-25 19:54:25 | INFO     | django.server        | 45128 | 39060 | "GET /api/v1/etl-runs/2/graph/ HTTP/1.1" 200 599
+2026-05-25 19:54:25 | INFO     | django.server        | 45128 | 33960 | "GET /api/v1/etl-flows/4/runs/ HTTP/1.1" 200 840
+2026-05-25 19:54:25 | WARNING  | django.request       | 45128 | 40128 | Not Found: /api/v1/etl-flows/1/run/
+2026-05-25 19:54:25 | WARNING  | django.server        | 45128 | 40128 | "POST /api/v1/etl-flows/1/run/ HTTP/1.1" 404 115
+2026-05-25 20:07:23 | INFO     | django.utils.autoreload | 7760 | 16176 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:23 | INFO     | django.utils.autoreload | 45636 | 40268 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:23 | INFO     | django.utils.autoreload | 44916 | 15780 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:23 | INFO     | django.utils.autoreload | 44780 | 8404 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:23 | INFO     | django.utils.autoreload | 7260 | 18292 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:23 | INFO     | django.utils.autoreload | 45128 | 10780 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:23 | INFO     | django.utils.autoreload | 31668 | 21124 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:24 | INFO     | django.utils.autoreload | 1524 | 33780 | Watching for file changes with StatReloader
+2026-05-25 20:07:24 | INFO     | django.utils.autoreload | 3980 | 42448 | Watching for file changes with StatReloader
+2026-05-25 20:07:24 | INFO     | django.utils.autoreload | 29456 | 42192 | Watching for file changes with StatReloader
+2026-05-25 20:07:24 | INFO     | django.utils.autoreload | 46832 | 4544 | Watching for file changes with StatReloader
+2026-05-25 20:07:24 | INFO     | django.utils.autoreload | 35816 | 16912 | Watching for file changes with StatReloader
+2026-05-25 20:07:24 | INFO     | django.utils.autoreload | 16816 | 39628 | Watching for file changes with StatReloader
+2026-05-25 20:07:24 | INFO     | django.utils.autoreload | 11888 | 40648 | Watching for file changes with StatReloader
+2026-05-25 20:07:32 | INFO     | django.utils.autoreload | 3980 | 42448 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:32 | INFO     | django.utils.autoreload | 1524 | 33780 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 29456 | 42192 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 35816 | 16912 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 16816 | 39628 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 11888 | 40648 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 46832 | 4544 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 5980 | 44056 | Watching for file changes with StatReloader
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 19716 | 23072 | Watching for file changes with StatReloader
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 43028 | 25948 | Watching for file changes with StatReloader
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 3596 | 39848 | Watching for file changes with StatReloader
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 10728 | 31388 | Watching for file changes with StatReloader
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 39748 | 16764 | Watching for file changes with StatReloader
+2026-05-25 20:07:33 | INFO     | django.utils.autoreload | 21764 | 10064 | Watching for file changes with StatReloader
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 19716 | 23072 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 5980 | 44056 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 43028 | 25948 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 3596 | 39848 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 21764 | 10064 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 39748 | 16764 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 10728 | 31388 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 18020 | 12096 | Watching for file changes with StatReloader
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 39204 | 43720 | Watching for file changes with StatReloader
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 31072 | 28076 | Watching for file changes with StatReloader
+2026-05-25 20:08:01 | INFO     | django.utils.autoreload | 4880 | 35908 | Watching for file changes with StatReloader
+2026-05-25 20:08:02 | INFO     | django.utils.autoreload | 45580 | 45496 | Watching for file changes with StatReloader
+2026-05-25 20:08:02 | INFO     | django.utils.autoreload | 40364 | 30380 | Watching for file changes with StatReloader
+2026-05-25 20:08:02 | INFO     | django.utils.autoreload | 2696 | 46876 | Watching for file changes with StatReloader
+2026-05-25 20:08:17 | INFO     | django.utils.autoreload | 39204 | 43720 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:17 | INFO     | django.utils.autoreload | 31072 | 28076 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:17 | INFO     | django.utils.autoreload | 18020 | 12096 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 2696 | 46876 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 40364 | 30380 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 4880 | 35908 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 45580 | 45496 | E:\002project\007programe\002data\backend\sync\views.py changed, reloading.
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 43304 | 30800 | Watching for file changes with StatReloader
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 46060 | 44484 | Watching for file changes with StatReloader
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 38996 | 39184 | Watching for file changes with StatReloader
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 3356 | 27912 | Watching for file changes with StatReloader
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 29576 | 44712 | Watching for file changes with StatReloader
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 36144 | 43932 | Watching for file changes with StatReloader
+2026-05-25 20:08:18 | INFO     | django.utils.autoreload | 5940 | 42600 | Watching for file changes with StatReloader
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 46060 | 44484 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 43304 | 30800 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 38996 | 39184 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 35596 | 22716 | Watching for file changes with StatReloader
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 37676 | 18216 | Watching for file changes with StatReloader
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 43168 | 40676 | Watching for file changes with StatReloader
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 29576 | 44712 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 3356 | 27912 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 36144 | 43932 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:34 | INFO     | django.utils.autoreload | 5940 | 42600 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:35 | INFO     | django.utils.autoreload | 14156 | 44340 | Watching for file changes with StatReloader
+2026-05-25 20:08:35 | INFO     | django.utils.autoreload | 34768 | 43564 | Watching for file changes with StatReloader
+2026-05-25 20:08:35 | INFO     | django.utils.autoreload | 37788 | 35032 | Watching for file changes with StatReloader
+2026-05-25 20:08:35 | INFO     | django.utils.autoreload | 10076 | 31044 | Watching for file changes with StatReloader
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 43168 | 40676 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 35596 | 22716 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 37676 | 18216 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 43124 | 19712 | Watching for file changes with StatReloader
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 42744 | 32200 | Watching for file changes with StatReloader
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 22424 | 31148 | Watching for file changes with StatReloader
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 10076 | 31044 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 34768 | 43564 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 14156 | 44340 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:08:59 | INFO     | django.utils.autoreload | 37788 | 35032 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:00 | INFO     | django.utils.autoreload | 36320 | 27956 | Watching for file changes with StatReloader
+2026-05-25 20:09:00 | INFO     | django.utils.autoreload | 7960 | 11416 | Watching for file changes with StatReloader
+2026-05-25 20:09:00 | INFO     | django.utils.autoreload | 34960 | 22648 | Watching for file changes with StatReloader
+2026-05-25 20:09:00 | INFO     | django.utils.autoreload | 43520 | 35884 | Watching for file changes with StatReloader
+2026-05-25 20:09:14 | INFO     | django.utils.autoreload | 22424 | 31148 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:14 | INFO     | django.utils.autoreload | 43124 | 19712 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:14 | INFO     | django.utils.autoreload | 42744 | 32200 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 29932 | 42556 | Watching for file changes with StatReloader
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 18928 | 21680 | Watching for file changes with StatReloader
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 28784 | 17612 | Watching for file changes with StatReloader
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 36320 | 27956 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 7960 | 11416 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 34960 | 22648 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 43520 | 35884 | E:\002project\007programe\002data\backend\data\datasource_views.py changed, reloading.
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 41680 | 41888 | Watching for file changes with StatReloader
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 32044 | 19216 | Watching for file changes with StatReloader
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 42048 | 7916 | Watching for file changes with StatReloader
+2026-05-25 20:09:15 | INFO     | django.utils.autoreload | 33872 | 40484 | Watching for file changes with StatReloader
+2026-05-25 20:09:28 | INFO     | django.utils.autoreload | 32044 | 19216 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:28 | INFO     | django.utils.autoreload | 42048 | 7916 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:28 | INFO     | django.utils.autoreload | 33872 | 40484 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 29932 | 42556 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 46008 | 15536 | Watching for file changes with StatReloader
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 18928 | 21680 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 28784 | 17612 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 45884 | 39440 | Watching for file changes with StatReloader
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 6260 | 42916 | Watching for file changes with StatReloader
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 11832 | 40288 | Watching for file changes with StatReloader
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 41680 | 41888 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 24008 | 4620 | Watching for file changes with StatReloader
+2026-05-25 20:09:29 | INFO     | django.utils.autoreload | 34740 | 46392 | Watching for file changes with StatReloader
+2026-05-25 20:09:30 | INFO     | django.utils.autoreload | 45728 | 23608 | Watching for file changes with StatReloader
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 34740 | 46392 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 24008 | 4620 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 45728 | 23608 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 39156 | 37460 | Watching for file changes with StatReloader
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 44076 | 32252 | Watching for file changes with StatReloader
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 46008 | 15536 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 45884 | 39440 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 6260 | 42916 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 24244 | 32760 | Watching for file changes with StatReloader
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 11832 | 40288 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:09:51 | INFO     | django.utils.autoreload | 41864 | 9888 | Watching for file changes with StatReloader
+2026-05-25 20:09:52 | INFO     | django.utils.autoreload | 30088 | 44440 | Watching for file changes with StatReloader
+2026-05-25 20:09:52 | INFO     | django.utils.autoreload | 17876 | 2412 | Watching for file changes with StatReloader
+2026-05-25 20:09:52 | INFO     | django.utils.autoreload | 43716 | 22916 | Watching for file changes with StatReloader
+2026-05-25 20:10:07 | INFO     | django.utils.autoreload | 39156 | 37460 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:10:07 | INFO     | django.utils.autoreload | 24244 | 32760 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:10:07 | INFO     | django.utils.autoreload | 41864 | 9888 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:10:07 | INFO     | django.utils.autoreload | 41584 | 4168 | Watching for file changes with StatReloader
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 29716 | 12008 | Watching for file changes with StatReloader
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 30088 | 44440 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 17876 | 2412 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 43716 | 22916 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 27244 | 45740 | Watching for file changes with StatReloader
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 44076 | 32252 | E:\002project\007programe\002data\backend\etl\views.py changed, reloading.
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 22460 | 33512 | Watching for file changes with StatReloader
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 25424 | 9184 | Watching for file changes with StatReloader
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 35176 | 44672 | Watching for file changes with StatReloader
+2026-05-25 20:10:08 | INFO     | django.utils.autoreload | 40128 | 19516 | Watching for file changes with StatReloader
+2026-05-25 20:10:39 | INFO     | django.utils.autoreload | 41800 | 35140 | Watching for file changes with StatReloader
+2026-05-25 20:10:42 | INFO     | django.server        | 41584 | 31084 | "POST /api/v1/etl-flows/4/run/ HTTP/1.1" 200 1859
+2026-05-25 20:10:42 | WARNING  | django.request       | 41584 | 32716 | Forbidden: /api/v1/etl-flows/4/run/
+2026-05-25 20:10:42 | WARNING  | django.server        | 41584 | 32716 | "POST /api/v1/etl-flows/4/run/ HTTP/1.1" 403 135
+2026-05-25 20:10:42 | WARNING  | django.request       | 41584 | 31328 | Forbidden: /api/v1/datasources/4/
+2026-05-25 20:10:42 | WARNING  | django.server        | 41584 | 31328 | "DELETE /api/v1/datasources/4/ HTTP/1.1" 403 145
+2026-05-25 20:10:42 | INFO     | django.server        | 41584 | 30652 | "DELETE /api/v1/datasources/4/ HTTP/1.1" 200 107
+2026-05-25 20:10:42 | WARNING  | django.request       | 41584 | 11888 | Not Found: /api/v1/sync-tasks/3/execute/
+2026-05-25 20:10:42 | WARNING  | django.server        | 41584 | 11888 | "POST /api/v1/sync-tasks/3/execute/ HTTP/1.1" 404 127
+2026-05-25 20:10:42 | WARNING  | django.request       | 41584 | 35984 | Forbidden: /api/v1/sync-tasks/3/execute/
+2026-05-25 20:10:42 | WARNING  | django.server        | 41584 | 35984 | "POST /api/v1/sync-tasks/3/execute/ HTTP/1.1" 403 140
+2026-05-25 20:10:42 | INFO     | django.server        | 41584 | 29504 | "GET /api/v1/datasources/ HTTP/1.1" 200 434
+2026-05-25 20:31:43 | INFO     | django.utils.autoreload | 25424 | 9184 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:43 | INFO     | django.utils.autoreload | 35176 | 44672 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 29716 | 12008 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 22460 | 33512 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 27244 | 45740 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 41584 | 4168 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 41800 | 35140 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 40128 | 19516 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 38628 | 37904 | Watching for file changes with StatReloader
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 39236 | 10416 | Watching for file changes with StatReloader
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 44404 | 2900 | Watching for file changes with StatReloader
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 24484 | 8396 | Watching for file changes with StatReloader
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 7080 | 26212 | Watching for file changes with StatReloader
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 5076 | 46988 | Watching for file changes with StatReloader
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 13104 | 44972 | Watching for file changes with StatReloader
+2026-05-25 20:31:44 | INFO     | django.utils.autoreload | 20244 | 3036 | Watching for file changes with StatReloader
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 7080 | 26212 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 24484 | 8396 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 5076 | 46988 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 13104 | 44972 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 20244 | 3036 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 44396 | 22640 | Watching for file changes with StatReloader
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 42308 | 45228 | Watching for file changes with StatReloader
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 44896 | 596 | Watching for file changes with StatReloader
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 29020 | 43604 | Watching for file changes with StatReloader
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 42708 | 22916 | Watching for file changes with StatReloader
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 39236 | 10416 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 38628 | 37904 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:10 | INFO     | django.utils.autoreload | 44404 | 2900 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:11 | INFO     | django.utils.autoreload | 25296 | 29412 | Watching for file changes with StatReloader
+2026-05-25 20:32:11 | INFO     | django.utils.autoreload | 18576 | 40396 | Watching for file changes with StatReloader
+2026-05-25 20:32:11 | INFO     | django.utils.autoreload | 12208 | 40512 | Watching for file changes with StatReloader
+2026-05-25 20:32:19 | INFO     | django.utils.autoreload | 25296 | 29412 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 18576 | 40396 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 12208 | 40512 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 44396 | 22640 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 34564 | 38060 | Watching for file changes with StatReloader
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 40352 | 27360 | Watching for file changes with StatReloader
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 42308 | 45228 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 44896 | 596 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 4076 | 34876 | Watching for file changes with StatReloader
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 42708 | 22916 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 29020 | 43604 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 34636 | 12920 | Watching for file changes with StatReloader
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 43224 | 35220 | Watching for file changes with StatReloader
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 41172 | 32252 | Watching for file changes with StatReloader
+2026-05-25 20:32:20 | INFO     | django.utils.autoreload | 31792 | 46536 | Watching for file changes with StatReloader
+2026-05-25 20:32:21 | INFO     | django.utils.autoreload | 31116 | 30328 | Watching for file changes with StatReloader
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 34636 | 12920 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 34564 | 38060 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 43224 | 35220 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 4076 | 34876 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 40352 | 27360 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 44772 | 30832 | Watching for file changes with StatReloader
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 11176 | 24376 | Watching for file changes with StatReloader
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 9756 | 26952 | Watching for file changes with StatReloader
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 12904 | 41488 | Watching for file changes with StatReloader
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 3400 | 38100 | Watching for file changes with StatReloader
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 41172 | 32252 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 31116 | 30328 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:50 | INFO     | django.utils.autoreload | 31792 | 46536 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:33:51 | INFO     | django.utils.autoreload | 26680 | 36384 | Watching for file changes with StatReloader
+2026-05-25 20:33:51 | INFO     | django.utils.autoreload | 40300 | 46768 | Watching for file changes with StatReloader
+2026-05-25 20:33:51 | INFO     | django.utils.autoreload | 27552 | 31756 | Watching for file changes with StatReloader
+2026-05-25 20:34:21 | INFO     | django.utils.autoreload | 15740 | 45700 | Watching for file changes with StatReloader
+2026-05-25 20:34:23 | INFO     | django.server        | 9756 | 43560 | "POST /api/v1/dashboards/ HTTP/1.1" 201 389
+2026-05-25 20:34:23 | INFO     | django.server        | 9756 | 39196 | "POST /api/v1/dashboards/ HTTP/1.1" 201 353
+2026-05-25 20:34:23 | INFO     | django.server        | 9756 | 18120 | "POST /api/v1/dashboards/1/widgets/ HTTP/1.1" 201 366
+2026-05-25 20:34:23 | INFO     | django.server        | 9756 | 29292 | "POST /api/v1/dashboards/1/widgets/ HTTP/1.1" 201 365
+2026-05-25 20:34:23 | INFO     | django.server        | 9756 | 2104 | "POST /api/v1/dashboards/1/widgets/ HTTP/1.1" 201 365
+2026-05-25 20:34:24 | WARNING  | django.request       | 9756 | 46408 | Bad Request: /api/v1/dashboards/1/widgets/
+2026-05-25 20:34:24 | WARNING  | django.server        | 9756 | 46408 | "POST /api/v1/dashboards/1/widgets/ HTTP/1.1" 400 238
+2026-05-25 20:34:41 | INFO     | django.server        | 9756 | 37244 | "GET /api/v1/dashboards/1/ HTTP/1.1" 200 1157
+2026-05-25 20:34:41 | INFO     | django.server        | 9756 | 5928 | "PUT /api/v1/widgets/1/ HTTP/1.1" 200 368
+2026-05-25 20:34:41 | INFO     | django.server        | 9756 | 41872 | "POST /api/v1/widgets/1/data/ HTTP/1.1" 200 627
+2026-05-25 20:34:41 | INFO     | django.server        | 9756 | 44416 | "POST /api/v1/widgets/2/data/ HTTP/1.1" 200 370
+2026-05-25 20:34:41 | INFO     | django.server        | 9756 | 42596 | "POST /api/v1/widgets/3/data/ HTTP/1.1" 200 391
+2026-05-25 20:34:41 | INFO     | django.server        | 9756 | 46736 | "GET /api/v1/dashboards/ HTTP/1.1" 200 645
+2026-05-25 20:34:41 | INFO     | django.server        | 9756 | 5532 | "GET /api/v1/dashboards/1/widgets/ HTTP/1.1" 200 900
+2026-05-25 20:34:42 | INFO     | django.server        | 9756 | 32464 | "DELETE /api/v1/dashboards/1/ HTTP/1.1" 200 107
+2026-05-25 20:34:42 | WARNING  | django.request       | 9756 | 24336 | Method Not Allowed (GET): /api/v1/widgets/1/data/
+2026-05-25 20:34:42 | WARNING  | django.server        | 9756 | 24336 | "GET /api/v1/widgets/1/data/ HTTP/1.1" 405 0
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 27552 | 31756 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 15740 | 45700 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 3400 | 38100 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 40300 | 46768 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 12904 | 41488 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 44772 | 30832 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 9756 | 26952 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 11176 | 24376 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 3720 | 10388 | Watching for file changes with StatReloader
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 23124 | 46424 | Watching for file changes with StatReloader
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 40124 | 10656 | Watching for file changes with StatReloader
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 31816 | 36308 | Watching for file changes with StatReloader
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 18292 | 38648 | Watching for file changes with StatReloader
+2026-05-25 20:52:19 | INFO     | django.utils.autoreload | 26680 | 36384 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:52:20 | INFO     | django.utils.autoreload | 42744 | 41912 | Watching for file changes with StatReloader
+2026-05-25 20:52:20 | INFO     | django.utils.autoreload | 10336 | 40448 | Watching for file changes with StatReloader
+2026-05-25 20:52:20 | INFO     | django.utils.autoreload | 2580 | 18156 | Watching for file changes with StatReloader
+2026-05-25 20:52:20 | INFO     | django.utils.autoreload | 30828 | 44552 | Watching for file changes with StatReloader
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 40124 | 10656 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 23124 | 46424 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 42744 | 41912 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 3720 | 10388 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 18292 | 38648 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 31816 | 36308 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 10336 | 40448 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 2580 | 18156 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:18 | INFO     | django.utils.autoreload | 30828 | 44552 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 28804 | 40684 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 22592 | 34736 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 43692 | 27744 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 30652 | 29244 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 27356 | 34764 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 41948 | 38320 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 37704 | 31620 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 28288 | 43564 | Watching for file changes with StatReloader
+2026-05-25 20:53:19 | INFO     | django.utils.autoreload | 21836 | 31868 | Watching for file changes with StatReloader
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 28804 | 40684 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 22592 | 34736 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 30652 | 29244 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 43692 | 27744 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 41948 | 38320 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 27356 | 34764 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 37704 | 31620 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 28288 | 43564 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 21836 | 31868 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 45416 | 11352 | Watching for file changes with StatReloader
+2026-05-25 20:53:36 | INFO     | django.utils.autoreload | 29756 | 34244 | Watching for file changes with StatReloader
+2026-05-25 20:53:37 | INFO     | django.utils.autoreload | 34628 | 39240 | Watching for file changes with StatReloader
+2026-05-25 20:53:37 | INFO     | django.utils.autoreload | 32396 | 31852 | Watching for file changes with StatReloader
+2026-05-25 20:53:37 | INFO     | django.utils.autoreload | 2216 | 23820 | Watching for file changes with StatReloader
+2026-05-25 20:53:37 | INFO     | django.utils.autoreload | 13176 | 4796 | Watching for file changes with StatReloader
+2026-05-25 20:53:37 | INFO     | django.utils.autoreload | 41524 | 43280 | Watching for file changes with StatReloader
+2026-05-25 20:53:37 | INFO     | django.utils.autoreload | 23676 | 32480 | Watching for file changes with StatReloader
+2026-05-25 20:53:37 | INFO     | django.utils.autoreload | 11676 | 39536 | Watching for file changes with StatReloader
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 32396 | 31852 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 2216 | 23820 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 13176 | 4796 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 41524 | 43280 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 23676 | 32480 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 11676 | 39536 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 24244 | 45012 | Watching for file changes with StatReloader
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 27912 | 2188 | Watching for file changes with StatReloader
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 21864 | 35360 | Watching for file changes with StatReloader
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 40796 | 2944 | Watching for file changes with StatReloader
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 35244 | 31300 | Watching for file changes with StatReloader
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 17396 | 21880 | Watching for file changes with StatReloader
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 45416 | 11352 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 29756 | 34244 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:45 | INFO     | django.utils.autoreload | 34628 | 39240 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:53:46 | INFO     | django.utils.autoreload | 19712 | 22404 | Watching for file changes with StatReloader
+2026-05-25 20:53:46 | INFO     | django.utils.autoreload | 21884 | 3260 | Watching for file changes with StatReloader
+2026-05-25 20:53:46 | INFO     | django.utils.autoreload | 24412 | 43808 | Watching for file changes with StatReloader
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 17396 | 21880 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 35244 | 31300 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 40796 | 2944 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 13992 | 36888 | Watching for file changes with StatReloader
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 3568 | 37052 | Watching for file changes with StatReloader
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 45860 | 588 | Watching for file changes with StatReloader
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 19712 | 22404 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 24412 | 43808 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:18 | INFO     | django.utils.autoreload | 21884 | 3260 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 24244 | 45012 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 27912 | 2188 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 21864 | 35360 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 34060 | 9092 | Watching for file changes with StatReloader
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 9368 | 12136 | Watching for file changes with StatReloader
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 41800 | 44760 | Watching for file changes with StatReloader
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 5860 | 3692 | Watching for file changes with StatReloader
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 29796 | 9260 | Watching for file changes with StatReloader
+2026-05-25 20:54:19 | INFO     | django.utils.autoreload | 39196 | 14836 | Watching for file changes with StatReloader
+2026-05-25 20:55:51 | INFO     | django.utils.autoreload | 43448 | 39212 | Watching for file changes with StatReloader
+2026-05-25 20:55:53 | INFO     | django.server        | 3568 | 10064 | "POST /api/v1/workspaces/ HTTP/1.1" 201 446
+2026-05-25 20:55:53 | INFO     | django.server        | 3568 | 11660 | "POST /api/v1/workspaces/ HTTP/1.1" 201 368
+2026-05-25 20:55:53 | INFO     | django.server        | 3568 | 24492 | "GET /api/v1/workspaces/?search=\xca\xfd\xbe\xdd HTTP/1.1" 200 141
+2026-05-25 20:55:53 | INFO     | django.server        | 3568 | 24716 | "GET /api/v1/workspaces/1/ HTTP/1.1" 200 429
+2026-05-25 20:55:53 | INFO     | django.server        | 3568 | 46036 | "GET /api/v1/workspaces/1/members/ HTTP/1.1" 200 228
+2026-05-25 20:55:54 | INFO     | django.server        | 3568 | 31988 | "POST /api/v1/workspaces/1/members/ HTTP/1.1" 201 224
+2026-05-25 20:55:54 | INFO     | django.server        | 3568 | 6216 | "POST /api/v1/workspaces/1/members/ HTTP/1.1" 201 220
+2026-05-25 20:55:54 | INFO     | django.server        | 3568 | 29904 | "POST /api/v1/workspaces/1/announcements/ HTTP/1.1" 201 367
+2026-05-25 20:55:54 | INFO     | django.server        | 3568 | 41916 | "POST /api/v1/workspaces/1/announcements/ HTTP/1.1" 201 333
+2026-05-25 20:55:54 | INFO     | django.server        | 3568 | 45084 | "PUT /api/v1/workspaces/1/announcements/2/ HTTP/1.1" 200 335
+2026-05-25 20:55:54 | WARNING  | django.request       | 3568 | 36936 | Forbidden: /api/v1/workspaces/
+2026-05-25 20:55:54 | WARNING  | django.server        | 3568 | 36936 | "POST /api/v1/workspaces/ HTTP/1.1" 403 144
+2026-05-25 20:55:54 | INFO     | django.server        | 3568 | 39964 | "DELETE /api/v1/workspaces/2/ HTTP/1.1" 200 107
+2026-05-25 20:55:54 | INFO     | django.server        | 3568 | 11132 | "GET /api/v1/workspaces/ HTTP/1.1" 200 482
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 13992 | 36888 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 3568 | 37052 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 34060 | 9092 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 5860 | 3692 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 39196 | 14836 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 45628 | 46160 | Watching for file changes with StatReloader
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 12760 | 46280 | Watching for file changes with StatReloader
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 27600 | 41104 | Watching for file changes with StatReloader
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 39992 | 33780 | Watching for file changes with StatReloader
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 9368 | 12136 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:13 | INFO     | django.utils.autoreload | 29796 | 9260 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 41800 | 44760 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 43448 | 39212 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 11888 | 46504 | Watching for file changes with StatReloader
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 45860 | 588 | E:\002project\007programe\002data\backend\collaboration\models.py changed, reloading.
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 35600 | 25260 | Watching for file changes with StatReloader
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 45504 | 35720 | Watching for file changes with StatReloader
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 7152 | 39332 | Watching for file changes with StatReloader
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 44572 | 20232 | Watching for file changes with StatReloader
+2026-05-25 20:58:14 | INFO     | django.utils.autoreload | 46644 | 29028 | Watching for file changes with StatReloader
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 35600 | 25260 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 7152 | 39332 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 44572 | 20232 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 45504 | 35720 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 46644 | 29028 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 45628 | 46160 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 39992 | 33780 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 12760 | 46280 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 39692 | 42644 | Watching for file changes with StatReloader
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 42992 | 35760 | Watching for file changes with StatReloader
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 27600 | 41104 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 11888 | 46504 | E:\002project\007programe\002data\backend\collaboration\workspace_urls.py changed, reloading.
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 7036 | 32044 | Watching for file changes with StatReloader
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 47036 | 34764 | Watching for file changes with StatReloader
+2026-05-25 20:59:08 | INFO     | django.utils.autoreload | 23020 | 43160 | Watching for file changes with StatReloader
+2026-05-25 20:59:09 | INFO     | django.utils.autoreload | 41948 | 40280 | Watching for file changes with StatReloader
+2026-05-25 20:59:09 | INFO     | django.utils.autoreload | 11280 | 6116 | Watching for file changes with StatReloader
+2026-05-25 20:59:09 | INFO     | django.utils.autoreload | 43564 | 40384 | Watching for file changes with StatReloader
+2026-05-25 20:59:09 | INFO     | django.utils.autoreload | 39392 | 43268 | Watching for file changes with StatReloader
+2026-05-25 20:59:09 | INFO     | django.utils.autoreload | 32724 | 6416 | Watching for file changes with StatReloader
+2026-05-25 20:59:51 | INFO     | django.utils.autoreload | 38084 | 46004 | Watching for file changes with StatReloader
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 10468 | "POST /api/v1/workspaces/1/comments/ HTTP/1.1" 201 342
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 42012 | "POST /api/v1/workspaces/1/comments/ HTTP/1.1" 201 311
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 44300 | "GET /api/v1/workspaces/1/comments/?resource_type=task&resource_id=1 HTTP/1.1" 200 586
+2026-05-25 20:59:54 | WARNING  | django.request       | 39692 | 12088 | Bad Request: /api/v1/workspaces/1/comments/
+2026-05-25 20:59:54 | WARNING  | django.server        | 39692 | 12088 | "POST /api/v1/workspaces/1/comments/ HTTP/1.1" 400 204
+2026-05-25 20:59:54 | ERROR    | django.request       | 39692 | 2216 | Internal Server Error: /api/v1/workspaces/1/tasks/
+Traceback (most recent call last):
+  File "C:\Users\ASUS\miniconda3\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ASUS\miniconda3\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ASUS\miniconda3\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\miniconda3\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\ASUS\miniconda3\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\ASUS\miniconda3\Lib\site-packages\django\views\generic\base.py", line 145, in dispatch
+    return handler(request, *args, **kwargs)
+  File "E:\002project\007programe\002data\backend\collaboration\task_views.py", line 63, in post
+    return success_response(task.to_dict(), '创建成功', 201)
+                            ~~~~~~~~~~~~^^
+  File "E:\002project\007programe\002data\backend\collaboration\models.py", line 120, in to_dict
+    'priority': self.priority, 'due_date': self.due_date.isoformat() if self.due_date else None,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'isoformat'. Did you mean: 'format'?
+2026-05-25 20:59:54 | ERROR    | django.server        | 39692 | 2216 | "POST /api/v1/workspaces/1/tasks/ HTTP/1.1" 500 97499
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 12048 | "POST /api/v1/workspaces/1/tasks/ HTTP/1.1" 201 395
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 17280 | "GET /api/v1/workspaces/1/tasks/?status=doing HTTP/1.1" 200 431
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 536 | "PUT /api/v1/workspaces/1/tasks/1/ HTTP/1.1" 200 430
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 33824 | "POST /api/v1/workspaces/1/resources/ HTTP/1.1" 201 309
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 43088 | "GET /api/v1/workspaces/1/resources/ HTTP/1.1" 200 317
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 13080 | "POST /api/v1/workspaces/1/comments/ HTTP/1.1" 201 283
+2026-05-25 20:59:54 | WARNING  | django.request       | 39692 | 11924 | Forbidden: /api/v1/workspaces/1/tasks/
+2026-05-25 20:59:54 | WARNING  | django.server        | 39692 | 11924 | "POST /api/v1/workspaces/1/tasks/ HTTP/1.1" 403 149
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 40568 | "DELETE /api/v1/workspaces/1/ HTTP/1.1" 200 107
+2026-05-25 20:59:54 | INFO     | django.server        | 39692 | 34604 | "GET /api/v1/workspaces/ HTTP/1.1" 200 141
+2026-05-25 21:14:54 | INFO     | django.utils.autoreload | 23020 | 43160 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:54 | INFO     | django.utils.autoreload | 32724 | 6416 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 42992 | 35760 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 39392 | 43268 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 41948 | 40280 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 45676 | 42952 | Watching for file changes with StatReloader
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 31668 | 5528 | Watching for file changes with StatReloader
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 43564 | 40384 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 47036 | 34764 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 39692 | 42644 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 7036 | 32044 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 38084 | 46004 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 34148 | 29064 | Watching for file changes with StatReloader
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 25272 | 40524 | Watching for file changes with StatReloader
+2026-05-25 21:14:55 | INFO     | django.utils.autoreload | 11280 | 6116 | E:\002project\007programe\002data\backend\audit\models.py changed, reloading.
+2026-05-25 21:14:56 | INFO     | django.utils.autoreload | 24760 | 6044 | Watching for file changes with StatReloader
+2026-05-25 21:14:56 | INFO     | django.utils.autoreload | 10972 | 588 | Watching for file changes with StatReloader
+2026-05-25 21:14:56 | INFO     | django.utils.autoreload | 40944 | 19556 | Watching for file changes with StatReloader
+2026-05-25 21:14:56 | INFO     | django.utils.autoreload | 27248 | 44688 | Watching for file changes with StatReloader
+2026-05-25 21:14:56 | INFO     | django.utils.autoreload | 46188 | 45216 | Watching for file changes with StatReloader
+2026-05-25 21:14:56 | INFO     | django.utils.autoreload | 23824 | 38928 | Watching for file changes with StatReloader
+2026-05-25 21:15:09 | INFO     | django.utils.autoreload | 34148 | 29064 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:09 | INFO     | django.utils.autoreload | 34288 | 32664 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:09 | INFO     | django.utils.autoreload | 25272 | 40524 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 24760 | 6044 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 10972 | 588 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 12512 | 30460 | Watching for file changes with StatReloader
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 41516 | 25352 | Watching for file changes with StatReloader
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 16876 | 42812 | Watching for file changes with StatReloader
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 40944 | 19556 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 27248 | 44688 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 46188 | 45216 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 31668 | 5528 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 23824 | 38928 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 45676 | 42952 | E:\002project\007programe\002data\backend\audit\views.py changed, reloading.
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 24016 | 26080 | Watching for file changes with StatReloader
+2026-05-25 21:15:10 | INFO     | django.utils.autoreload | 4152 | 12232 | Watching for file changes with StatReloader
+2026-05-25 21:15:11 | INFO     | django.utils.autoreload | 18032 | 38388 | Watching for file changes with StatReloader
+2026-05-25 21:15:11 | INFO     | django.utils.autoreload | 46924 | 29244 | Watching for file changes with StatReloader
+2026-05-25 21:15:11 | INFO     | django.utils.autoreload | 35884 | 3260 | Watching for file changes with StatReloader
+2026-05-25 21:15:11 | INFO     | django.utils.autoreload | 42496 | 38592 | Watching for file changes with StatReloader
+2026-05-25 21:15:11 | INFO     | django.utils.autoreload | 19828 | 42520 | Watching for file changes with StatReloader
+2026-05-25 21:15:11 | INFO     | django.utils.autoreload | 33504 | 42688 | Watching for file changes with StatReloader
+2026-05-25 21:15:29 | INFO     | django.utils.autoreload | 4152 | 12232 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:29 | INFO     | django.utils.autoreload | 24016 | 26080 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 18032 | 38388 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 46924 | 29244 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 42496 | 38592 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 33504 | 42688 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 35884 | 3260 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 19828 | 42520 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 34504 | 44788 | Watching for file changes with StatReloader
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 11276 | 45252 | Watching for file changes with StatReloader
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 44348 | 15912 | Watching for file changes with StatReloader
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 38552 | 46948 | Watching for file changes with StatReloader
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 41516 | 25352 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 12512 | 30460 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 16876 | 42812 | E:\002project\007programe\002data\backend\audit\urls.py changed, reloading.
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 29452 | 39148 | Watching for file changes with StatReloader
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 45064 | 41476 | Watching for file changes with StatReloader
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 11352 | 31852 | Watching for file changes with StatReloader
+2026-05-25 21:15:30 | INFO     | django.utils.autoreload | 2412 | 40532 | Watching for file changes with StatReloader
+2026-05-25 21:15:31 | INFO     | django.utils.autoreload | 4576 | 42308 | Watching for file changes with StatReloader
+2026-05-25 21:15:31 | INFO     | django.utils.autoreload | 7144 | 35776 | Watching for file changes with StatReloader
+2026-05-25 21:15:31 | INFO     | django.utils.autoreload | 45128 | 19272 | Watching for file changes with StatReloader
+2026-05-25 21:16:02 | INFO     | django.utils.autoreload | 4576 | 42308 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:02 | INFO     | django.utils.autoreload | 45128 | 19272 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:02 | INFO     | django.utils.autoreload | 7144 | 35776 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 11276 | 45252 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 34504 | 44788 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 44348 | 15912 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 38552 | 46948 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 28820 | 41880 | Watching for file changes with StatReloader
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 24440 | 9152 | Watching for file changes with StatReloader
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 9200 | 36304 | Watching for file changes with StatReloader
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 18300 | 23968 | Watching for file changes with StatReloader
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 30256 | 40956 | Watching for file changes with StatReloader
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 46844 | 42808 | Watching for file changes with StatReloader
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 45064 | 41476 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 29452 | 39148 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 11352 | 31852 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 2412 | 40532 | E:\002project\007programe\002data\backend\config\urls.py changed, reloading.
+2026-05-25 21:16:03 | INFO     | django.utils.autoreload | 13268 | 30704 | Watching for file changes with StatReloader
+2026-05-25 21:16:04 | INFO     | django.utils.autoreload | 7216 | 3464 | Watching for file changes with StatReloader
+2026-05-25 21:16:04 | INFO     | django.utils.autoreload | 45028 | 22188 | Watching for file changes with StatReloader
+2026-05-25 21:16:04 | INFO     | django.utils.autoreload | 11108 | 37988 | Watching for file changes with StatReloader
+2026-05-25 21:16:24 | INFO     | django.utils.autoreload | 24440 | 9152 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:24 | INFO     | django.utils.autoreload | 9200 | 36304 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:24 | INFO     | django.utils.autoreload | 28820 | 41880 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:24 | INFO     | django.utils.autoreload | 46844 | 42808 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:24 | INFO     | django.utils.autoreload | 30256 | 40956 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:24 | INFO     | django.utils.autoreload | 18300 | 23968 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:24 | INFO     | django.utils.autoreload | 13268 | 30704 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 45776 | 11900 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 42908 | 12468 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 42500 | 44928 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 40300 | 46840 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 7216 | 3464 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 14804 | 41452 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 46652 | 33768 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 45028 | 22188 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 10380 | 33628 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 37128 | 42936 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 11108 | 37988 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 43040 | 35836 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 40988 | 5700 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 31576 | 23464 | Watching for file changes with StatReloader
+2026-05-25 21:16:25 | INFO     | django.utils.autoreload | 18016 | 38672 | Watching for file changes with StatReloader
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 43040 | 35836 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 40988 | 5700 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 31576 | 23464 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 18016 | 38672 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 29308 | 40904 | Watching for file changes with StatReloader
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 45864 | 39040 | Watching for file changes with StatReloader
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 26168 | 37040 | Watching for file changes with StatReloader
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 2624 | 37912 | Watching for file changes with StatReloader
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 42908 | 12468 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 45776 | 11900 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 42500 | 44928 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 40300 | 46840 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 14804 | 41452 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 46652 | 33768 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:48 | INFO     | django.utils.autoreload | 37128 | 42936 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:49 | INFO     | django.utils.autoreload | 39212 | 22000 | Watching for file changes with StatReloader
+2026-05-25 21:16:49 | INFO     | django.utils.autoreload | 31796 | 45724 | Watching for file changes with StatReloader
+2026-05-25 21:16:49 | INFO     | django.utils.autoreload | 3404 | 24928 | Watching for file changes with StatReloader
+2026-05-25 21:16:49 | INFO     | django.utils.autoreload | 3816 | 41684 | Watching for file changes with StatReloader
+2026-05-25 21:16:49 | INFO     | django.utils.autoreload | 36852 | 19232 | Watching for file changes with StatReloader
+2026-05-25 21:16:49 | INFO     | django.utils.autoreload | 42336 | 37956 | Watching for file changes with StatReloader
+2026-05-25 21:16:49 | INFO     | django.utils.autoreload | 15148 | 23808 | Watching for file changes with StatReloader
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 29308 | 40904 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 45864 | 39040 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 2624 | 37912 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 26168 | 37040 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 40256 | 36356 | Watching for file changes with StatReloader
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 18552 | 44680 | Watching for file changes with StatReloader
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 24684 | 35288 | Watching for file changes with StatReloader
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 41928 | 6824 | Watching for file changes with StatReloader
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 39212 | 22000 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 3404 | 24928 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:16:59 | INFO     | django.utils.autoreload | 31796 | 45724 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 3816 | 41684 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 36852 | 19232 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 42336 | 37956 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 15148 | 23808 | E:\002project\007programe\002data\backend\permissions\constants.py changed, reloading.
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 45752 | 6080 | Watching for file changes with StatReloader
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 45496 | 8444 | Watching for file changes with StatReloader
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 39360 | 12064 | Watching for file changes with StatReloader
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 37688 | 30736 | Watching for file changes with StatReloader
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 14296 | 38348 | Watching for file changes with StatReloader
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 8896 | 31176 | Watching for file changes with StatReloader
+2026-05-25 21:17:00 | INFO     | django.utils.autoreload | 41004 | 38636 | Watching for file changes with StatReloader
+2026-05-25 21:18:09 | INFO     | django.utils.autoreload | 39360 | 12064 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:09 | INFO     | django.utils.autoreload | 45752 | 6080 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:09 | INFO     | django.utils.autoreload | 45496 | 8444 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:09 | INFO     | django.utils.autoreload | 37688 | 30736 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:09 | INFO     | django.utils.autoreload | 8896 | 31176 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:09 | INFO     | django.utils.autoreload | 14296 | 38348 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:09 | INFO     | django.utils.autoreload | 41004 | 38636 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 10884 | 25944 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 37768 | 37904 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 29476 | 4676 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 46480 | 2528 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 40256 | 36356 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 24684 | 35288 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 41928 | 6824 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 18552 | 44680 | E:\002project\007programe\002data\backend\audit\admin.py changed, reloading.
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 2104 | 44104 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 36500 | 43328 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 13260 | 38220 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 35012 | 8428 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 13168 | 42504 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 39976 | 39424 | Watching for file changes with StatReloader
+2026-05-25 21:18:10 | INFO     | django.utils.autoreload | 4916 | 29220 | Watching for file changes with StatReloader
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 36500 | 43328 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 2104 | 44104 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 13260 | 38220 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 35012 | 8428 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 13168 | 42504 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 39976 | 39424 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 4916 | 29220 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 10884 | 25944 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 41516 | 42812 | Watching for file changes with StatReloader
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 45408 | 36848 | Watching for file changes with StatReloader
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 43944 | 35468 | Watching for file changes with StatReloader
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 23416 | 39996 | Watching for file changes with StatReloader
+2026-05-25 21:19:06 | INFO     | django.utils.autoreload | 30552 | 13772 | Watching for file changes with StatReloader
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 42464 | 24140 | Watching for file changes with StatReloader
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 29476 | 4676 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 40204 | 42864 | Watching for file changes with StatReloader
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 37768 | 37904 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 46480 | 2528 | E:\002project\007programe\002data\backend\audit\migrations\0001_initial.py changed, reloading.
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 12444 | 43280 | Watching for file changes with StatReloader
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 43740 | 27244 | Watching for file changes with StatReloader
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 45240 | 45992 | Watching for file changes with StatReloader
+2026-05-25 21:19:07 | INFO     | django.utils.autoreload | 36040 | 39780 | Watching for file changes with StatReloader
+2026-05-25 21:19:42 | INFO     | django.utils.autoreload | 42408 | 7116 | Watching for file changes with StatReloader
+2026-05-25 21:19:44 | INFO     | django.server        | 45408 | 6756 | "POST /api/v1/etl-flows/ HTTP/1.1" 201 316
+2026-05-25 21:19:44 | INFO     | django.server        | 45408 | 43828 | "PUT /api/v1/dashboards/2/ HTTP/1.1" 200 324
+2026-05-25 21:19:44 | WARNING  | django.request       | 45408 | 46220 | Not Found: /api/v1/sync-tasks/3/
+2026-05-25 21:19:44 | WARNING  | django.server        | 45408 | 46220 | "DELETE /api/v1/sync-tasks/3/ HTTP/1.1" 404 127
+2026-05-25 21:19:44 | WARNING  | django.request       | 45408 | 14996 | Unauthorized: /api/v1/auth/login/
+2026-05-25 21:19:44 | WARNING  | django.server        | 45408 | 14996 | "POST /api/v1/auth/login/ HTTP/1.1" 401 184
+2026-05-25 21:19:45 | INFO     | django.server        | 45408 | 536 | "GET /api/v1/audit-logs/?page=1&page_size=5 HTTP/1.1" 200 1376
+2026-05-25 21:20:27 | WARNING  | django.request       | 45408 | 31956 | Forbidden: /api/v1/audit-logs/
+2026-05-25 21:20:27 | WARNING  | django.server        | 45408 | 31956 | "GET /api/v1/audit-logs/ HTTP/1.1" 403 109
+2026-05-25 21:20:27 | INFO     | django.server        | 45408 | 13700 | "GET /api/v1/audit-logs/?module=etl HTTP/1.1" 200 447
+2026-05-25 21:20:27 | INFO     | django.server        | 45408 | 44144 | "GET /api/v1/audit-logs/?status=failed HTTP/1.1" 200 754
+2026-05-25 21:20:27 | INFO     | django.server        | 45408 | 36564 | "GET /api/v1/audit-logs/?action=delete HTTP/1.1" 200 449
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 42408 | 7116 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 23416 | 39996 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 41516 | 42812 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 43944 | 35468 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 12444 | 43280 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 42464 | 24140 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 45408 | 36848 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 45240 | 45992 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 40204 | 42864 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 43740 | 27244 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 23896 | 44176 | Watching for file changes with StatReloader
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 32140 | 45688 | Watching for file changes with StatReloader
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 10808 | 38476 | Watching for file changes with StatReloader
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 26088 | 12460 | Watching for file changes with StatReloader
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 44704 | 2184 | Watching for file changes with StatReloader
+2026-05-25 22:03:27 | INFO     | django.utils.autoreload | 36672 | 35836 | Watching for file changes with StatReloader
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 12132 | 31720 | Watching for file changes with StatReloader
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 30552 | 13772 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 36040 | 39780 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 41432 | 19668 | Watching for file changes with StatReloader
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 21888 | 38692 | Watching for file changes with StatReloader
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 42132 | 25412 | Watching for file changes with StatReloader
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 44264 | 36580 | Watching for file changes with StatReloader
+2026-05-25 22:03:28 | INFO     | django.utils.autoreload | 45700 | 40672 | Watching for file changes with StatReloader
+2026-05-25 22:03:36 | INFO     | django.utils.autoreload | 10808 | 38476 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:36 | INFO     | django.utils.autoreload | 23896 | 44176 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:36 | INFO     | django.utils.autoreload | 32140 | 45688 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:36 | INFO     | django.utils.autoreload | 44704 | 2184 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:36 | INFO     | django.utils.autoreload | 26088 | 12460 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:36 | INFO     | django.utils.autoreload | 12132 | 31720 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:36 | INFO     | django.utils.autoreload | 36672 | 35836 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 42132 | 25412 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 21888 | 38692 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 41432 | 19668 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 40780 | 33452 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 47036 | 13996 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 9200 | 44924 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 45700 | 40672 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 44264 | 36580 | E:\002project\007programe\002data\backend\etl\models.py changed, reloading.
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 41780 | 10672 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 36316 | 16204 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 43548 | 22632 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 45424 | 27696 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 45208 | 41304 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 19216 | 39680 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 46596 | 44576 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 27944 | 45580 | Watching for file changes with StatReloader
+2026-05-25 22:03:37 | INFO     | django.utils.autoreload | 33580 | 41332 | Watching for file changes with StatReloader
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 36316 | 16204 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 19216 | 39680 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 45424 | 27696 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 46596 | 44576 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 33580 | 41332 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 27944 | 45580 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 1940 | 31956 | Watching for file changes with StatReloader
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 41200 | 31756 | Watching for file changes with StatReloader
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 26796 | 43028 | Watching for file changes with StatReloader
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 43484 | 35524 | Watching for file changes with StatReloader
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 47036 | 13996 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 28804 | 26660 | Watching for file changes with StatReloader
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 40780 | 33452 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 9200 | 44924 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 41780 | 10672 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:28 | INFO     | django.utils.autoreload | 10668 | 35268 | Watching for file changes with StatReloader
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 43548 | 22632 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 45208 | 41304 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 13288 | 46984 | Watching for file changes with StatReloader
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 13364 | 45876 | Watching for file changes with StatReloader
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 19096 | 5556 | Watching for file changes with StatReloader
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 36044 | 12124 | Watching for file changes with StatReloader
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 39288 | 43260 | Watching for file changes with StatReloader
+2026-05-25 22:04:29 | INFO     | django.utils.autoreload | 43588 | 40604 | Watching for file changes with StatReloader
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 13288 | 46984 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 19096 | 5556 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 13364 | 45876 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 36044 | 12124 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 39288 | 43260 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 43588 | 40604 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 23608 | 30520 | Watching for file changes with StatReloader
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 41200 | 31756 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 41668 | 41128 | Watching for file changes with StatReloader
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 14056 | 23668 | Watching for file changes with StatReloader
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 26796 | 43028 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 11948 | 37900 | Watching for file changes with StatReloader
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 37904 | 19828 | Watching for file changes with StatReloader
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 43484 | 35524 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 1940 | 31956 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 28804 | 26660 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:40 | INFO     | django.utils.autoreload | 10668 | 35268 | E:\002project\007programe\002data\backend\etl\run_views.py changed, reloading.
+2026-05-25 22:04:41 | INFO     | django.utils.autoreload | 34716 | 10520 | Watching for file changes with StatReloader
+2026-05-25 22:04:41 | INFO     | django.utils.autoreload | 38644 | 45828 | Watching for file changes with StatReloader
+2026-05-25 22:04:41 | INFO     | django.utils.autoreload | 42320 | 23240 | Watching for file changes with StatReloader
+2026-05-25 22:04:41 | INFO     | django.utils.autoreload | 35440 | 39652 | Watching for file changes with StatReloader
+2026-05-25 22:04:41 | INFO     | django.utils.autoreload | 21716 | 21680 | Watching for file changes with StatReloader
+2026-05-25 22:04:41 | INFO     | django.utils.autoreload | 45720 | 30416 | Watching for file changes with StatReloader
+2026-05-25 22:04:41 | INFO     | django.utils.autoreload | 45908 | 40592 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 45720 | 30416 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 21716 | 21680 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 35440 | 39652 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 45908 | 40592 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 23608 | 30520 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 41668 | 41128 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 14056 | 23668 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 11948 | 37900 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 34716 | 10520 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 11832 | 8896 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 42044 | 21508 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 44224 | 23464 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 37904 | 19828 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 37608 | 41164 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 23640 | 41680 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 38644 | 45828 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 22360 | 3404 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 41888 | 39736 | Watching for file changes with StatReloader
+2026-05-25 22:05:04 | INFO     | django.utils.autoreload | 42320 | 23240 | E:\002project\007programe\002data\backend\etl\runtime_engine.py changed, reloading.
+2026-05-25 22:05:05 | INFO     | django.utils.autoreload | 46632 | 37052 | Watching for file changes with StatReloader
+2026-05-25 22:05:05 | INFO     | django.utils.autoreload | 2684 | 11900 | Watching for file changes with StatReloader
+2026-05-25 22:05:05 | INFO     | django.utils.autoreload | 30040 | 46572 | Watching for file changes with StatReloader
+2026-05-25 22:05:05 | INFO     | django.utils.autoreload | 35984 | 17592 | Watching for file changes with StatReloader
+2026-05-25 22:05:05 | INFO     | django.utils.autoreload | 45384 | 6036 | Watching for file changes with StatReloader
+2026-05-25 22:09:18 | INFO     | django.utils.autoreload | 37204 | 7072 | Watching for file changes with StatReloader
+2026-05-25 22:09:21 | INFO     | django.server        | 42044 | 35976 | "POST /api/v1/etl-flows/ HTTP/1.1" 201 537
+2026-05-25 22:09:21 | INFO     | django.server        | 42044 | 22488 | "GET /api/v1/etl-flows/ HTTP/1.1" 200 1166
+2026-05-25 22:09:21 | INFO     | django.server        | 42044 | 45172 | "POST /api/v1/etl-flows/7/run/ HTTP/1.1" 200 1395
+2026-05-25 22:09:21 | INFO     | django.server        | 42044 | 18120 | "PUT /api/v1/etl-flows/7/ HTTP/1.1" 200 691
+2026-05-25 22:09:21 | INFO     | django.server        | 42044 | 13900 | "POST /api/v1/etl-flows/7/run/ HTTP/1.1" 200 1899
+2026-05-25 22:11:23 | INFO     | django.utils.autoreload | 30040 | 46572 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:23 | INFO     | django.utils.autoreload | 22360 | 3404 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:23 | INFO     | django.utils.autoreload | 2684 | 11900 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:23 | INFO     | django.utils.autoreload | 37608 | 41164 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:23 | INFO     | django.utils.autoreload | 46632 | 37052 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 42208 | 24040 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 10468 | 20348 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 42044 | 21508 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 23428 | 19840 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 37204 | 7072 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 45384 | 6036 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 35984 | 17592 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 41888 | 39736 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 44224 | 23464 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 5312 | 28608 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 24068 | 31244 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 23640 | 41680 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 11832 | 8896 | E:\002project\007programe\002data\backend\common\response.py changed, reloading.
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 38628 | 37124 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 29664 | 29988 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 22980 | 36984 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 21808 | 17404 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 30800 | 14748 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 29256 | 17988 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 30856 | 36832 | Watching for file changes with StatReloader
+2026-05-25 22:11:24 | INFO     | django.utils.autoreload | 33164 | 46108 | Watching for file changes with StatReloader
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 33164 | 46108 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 30800 | 14748 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 29256 | 17988 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 30856 | 36832 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 10468 | 20348 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 23428 | 19840 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 42208 | 24040 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 5312 | 28608 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 24068 | 31244 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 596 | 39456 | Watching for file changes with StatReloader
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 30168 | 43612 | Watching for file changes with StatReloader
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 12924 | 9796 | Watching for file changes with StatReloader
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 31156 | 33880 | Watching for file changes with StatReloader
+2026-05-25 22:11:44 | INFO     | django.utils.autoreload | 38628 | 37124 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 29664 | 29988 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 37224 | 22640 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 35012 | 37612 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 23416 | 17876 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 22980 | 36984 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 21808 | 17404 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 41036 | 9716 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 46448 | 11588 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 44300 | 18324 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 25032 | 14804 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 41708 | 37380 | Watching for file changes with StatReloader
+2026-05-25 22:11:45 | INFO     | django.utils.autoreload | 33268 | 6184 | Watching for file changes with StatReloader
+2026-05-25 22:13:05 | INFO     | django.utils.autoreload | 33432 | 10368 | Watching for file changes with StatReloader
+2026-05-25 22:13:08 | INFO     | django.server        | 30168 | 47076 | "GET /api/v1/datasources/ HTTP/1.1" 200 466
+2026-05-25 22:13:08 | INFO     | django.server        | 30168 | 42788 | "GET /api/v1/datasources/ HTTP/1.1" 200 466
+2026-05-25 22:13:08 | WARNING  | django.request       | 30168 | 24196 | Not Found: /api/v1/not-exist/
+2026-05-25 22:13:08 | WARNING  | django.server        | 30168 | 24196 | "GET /api/v1/not-exist/ HTTP/1.1" 404 8671
+2026-05-25 22:13:08 | INFO     | django.server        | 30168 | 7312 | "GET /api/v1/datasources/ HTTP/1.1" 200 466
+2026-05-25 22:13:08 | WARNING  | django.request       | 30168 | 37904 | Forbidden: /api/v1/etl-flows/1/run/
+2026-05-25 22:13:08 | WARNING  | django.server        | 30168 | 37904 | "POST /api/v1/etl-flows/1/run/ HTTP/1.1" 403 167
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 37224 | 22640 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 23416 | 17876 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 46448 | 11588 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 596 | 39456 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 41036 | 9716 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 30168 | 43612 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 31156 | 33880 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 44300 | 18324 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 25032 | 14804 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 33432 | 10368 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 41708 | 37380 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 35012 | 37612 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 33268 | 6184 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 12924 | 9796 | E:\002project\007programe\002data\backend\common\middleware.py changed, reloading.
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 39288 | 23108 | Watching for file changes with StatReloader
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 31644 | 43260 | Watching for file changes with StatReloader
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 27184 | 46404 | Watching for file changes with StatReloader
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 39064 | 36496 | Watching for file changes with StatReloader
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 42448 | 43152 | Watching for file changes with StatReloader
+2026-05-25 22:15:34 | INFO     | django.utils.autoreload | 13944 | 11904 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 29628 | 46984 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 32396 | 11764 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 47008 | 45972 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 42132 | 42512 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 38816 | 28084 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 42992 | 40412 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 47052 | 45120 | Watching for file changes with StatReloader
+2026-05-25 22:15:35 | INFO     | django.utils.autoreload | 12328 | 5568 | Watching for file changes with StatReloader
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 31644 | 43260 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 39288 | 23108 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 27184 | 46404 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 39064 | 36496 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 42448 | 43152 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 13944 | 11904 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 29628 | 46984 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 32396 | 11764 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 47008 | 45972 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 42132 | 42512 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 22592 | 39700 | Watching for file changes with StatReloader
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 43468 | 25364 | Watching for file changes with StatReloader
+2026-05-25 22:16:05 | INFO     | django.utils.autoreload | 41380 | 39980 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 38816 | 28084 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 12328 | 5568 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 42992 | 40412 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 47052 | 45120 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 45444 | 16176 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 44748 | 39448 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 46720 | 45828 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 44208 | 18552 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 6908 | 10732 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 46476 | 28524 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 21836 | 29064 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 35224 | 46640 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 32920 | 42144 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 45744 | 41556 | Watching for file changes with StatReloader
+2026-05-25 22:16:06 | INFO     | django.utils.autoreload | 43828 | 42288 | Watching for file changes with StatReloader
+2026-05-25 22:16:15 | INFO     | django.utils.autoreload | 43468 | 25364 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:15 | INFO     | django.utils.autoreload | 22592 | 39700 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:15 | INFO     | django.utils.autoreload | 41380 | 39980 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 44748 | 39448 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 45444 | 16176 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 46720 | 45828 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 44208 | 18552 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 28368 | 44924 | Watching for file changes with StatReloader
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 45780 | 38708 | Watching for file changes with StatReloader
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 27944 | 6172 | Watching for file changes with StatReloader
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 6908 | 10732 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 46476 | 28524 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 21836 | 29064 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 35224 | 46640 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 32920 | 42144 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 43828 | 42288 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 45744 | 41556 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 23576 | 34564 | Watching for file changes with StatReloader
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 26668 | 11276 | Watching for file changes with StatReloader
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 372 | 40968 | Watching for file changes with StatReloader
+2026-05-25 22:16:16 | INFO     | django.utils.autoreload | 44692 | 38556 | Watching for file changes with StatReloader
+2026-05-25 22:16:17 | INFO     | django.utils.autoreload | 38560 | 29440 | Watching for file changes with StatReloader
+2026-05-25 22:16:17 | INFO     | django.utils.autoreload | 43280 | 11308 | Watching for file changes with StatReloader
+2026-05-25 22:16:17 | INFO     | django.utils.autoreload | 3240 | 4504 | Watching for file changes with StatReloader
+2026-05-25 22:16:17 | INFO     | django.utils.autoreload | 44144 | 5788 | Watching for file changes with StatReloader
+2026-05-25 22:16:17 | INFO     | django.utils.autoreload | 42028 | 15616 | Watching for file changes with StatReloader
+2026-05-25 22:16:17 | INFO     | django.utils.autoreload | 42004 | 45132 | Watching for file changes with StatReloader
+2026-05-25 22:16:17 | INFO     | django.utils.autoreload | 41748 | 41300 | Watching for file changes with StatReloader
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 45780 | 38708 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 28368 | 44924 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 27944 | 6172 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 23576 | 34564 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 372 | 40968 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 26668 | 11276 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 22916 | 38236 | Watching for file changes with StatReloader
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 27360 | 31196 | Watching for file changes with StatReloader
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 10304 | 33796 | Watching for file changes with StatReloader
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 44692 | 38556 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 38560 | 29440 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 43280 | 11308 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:25 | INFO     | django.utils.autoreload | 3240 | 4504 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 7036 | 41960 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 44144 | 5788 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 42028 | 15616 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 41748 | 41300 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 42004 | 45132 | E:\002project\007programe\002data\backend\config\settings.py changed, reloading.
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 43528 | 43484 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 29580 | 43016 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 42896 | 45880 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 45700 | 40672 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 11624 | 17352 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 17252 | 21560 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 12512 | 38076 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 39620 | 18340 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 28900 | 22588 | Watching for file changes with StatReloader
+2026-05-25 22:16:26 | INFO     | django.utils.autoreload | 38276 | 39716 | Watching for file changes with StatReloader
+2026-05-25 22:16:52 | INFO     | django.utils.autoreload | 36876 | 39440 | Watching for file changes with StatReloader
+2026-05-25 22:16:54 | INFO     | django.server        | 10304 | 29464 | "GET /api/v1/datasources/ HTTP/1.1" 200 466
+2026-05-25 22:16:54 | INFO     | django.server        | 10304 | 5044 | "GET /api/v1/dashboards/ HTTP/1.1" 200 377
+2026-05-25 22:16:54 | WARNING  | django.request       | 10304 | 43560 | Not Found: /api/v1/not-found/
+2026-05-25 22:16:54 | WARNING  | django.server        | 10304 | 43560 | "GET /api/v1/not-found/ HTTP/1.1" 404 8671
+2026-05-25 22:16:54 | WARNING  | django.request       | 10304 | 45220 | Forbidden: /api/v1/etl-flows/1/run/
+2026-05-25 22:16:54 | WARNING  | django.server        | 10304 | 45220 | "POST /api/v1/etl-flows/1/run/ HTTP/1.1" 403 167
+2026-05-25 22:20:11 | INFO     | django.utils.autoreload | 10304 | 33796 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:11 | INFO     | django.utils.autoreload | 27360 | 31196 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:11 | INFO     | django.utils.autoreload | 7036 | 41960 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 42896 | 45880 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 45700 | 40672 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 11624 | 17352 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 39620 | 18340 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 29580 | 43016 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 43528 | 43484 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 36876 | 39440 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 17252 | 21560 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 28900 | 22588 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 38276 | 39716 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 22916 | 38236 | E:\002project\007programe\002data\backend\manage.py changed, reloading.
+2026-05-25 22:20:12 | INFO     | django.utils.autoreload | 12512 | 38076 | E:\002project\007programe\002data\backend\manage.py changed, reloading.

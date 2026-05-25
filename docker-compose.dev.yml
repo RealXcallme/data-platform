@@ -1,0 +1,9 @@
+# Docker dev mode: enable frontend mock (no backend required for login)
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      args:
+        VUE_APP_MOCK_ENABLED: "true"

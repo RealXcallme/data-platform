@@ -1,0 +1,9 @@
+"""Development Settings"""
+from .base import *
+
+DEBUG = True
+ALLOWED_HOSTS = ['*']
+CORS_ALLOW_ALL_ORIGINS = True
+
+LOGGING['handlers']['console']['level'] = 'DEBUG'
+LOGGING['loggers']['api']['level'] = 'DEBUG'
