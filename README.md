@@ -71,64 +71,38 @@
 
 ---
 
-## 环境要求
-
-### 本地开发
-
-| 依赖 | 最低版本 |
-|------|----------|
-| Python | 3.11+ |
-| Node.js | 18+ |
-| npm | 9+ |
-| SQLite | 内置 |
-
-### 生产部署
-
-| 依赖 | 说明 |
-|------|------|
-| PostgreSQL | 14 |
-| Redis | 6.2 |
-| Docker | 24+ / Docker Compose v2 |
-| Nginx | 1.18+ |
-
----
-
 ## 快速开始
 
 ### 本地开发
 
 ```bash
-# 1. 启动后端
+# 后端
 cd backend
 python -m venv .venv
-# Windows: .venv\Scripts\Activate.ps1
-# Linux/macOS: source .venv/bin/activate
-
+source .venv/bin/activate        # Linux/macOS
 pip install -r requirements.txt
 python manage.py migrate
-export DJANGO_SUPERUSER_USERNAME=admin DJANGO_SUPERUSER_PASSWORD=<your-password> DJANGO_SUPERUSER_EMAIL=admin@local.dev
-python create_admin.py
+python manage.py createsuperuser
 python manage.py runserver 127.0.0.1:8000
 
-# 2. 启动前端（新终端）
+# 前端（新终端）
 cd frontend
 npm install
-npm run dev                                      # http://localhost:8082
+npm run dev                       # http://localhost:8082
 ```
 
-访问 http://localhost:8082 使用刚创建的管理员账号登录。
+前端已通过 `vue.config.js` 配置 `/api` 代理到 `http://127.0.0.1:8000`。
 
-前端已通过 `vue.config.js` 配置 `/api` 代理到 `http://127.0.0.1:8000`，开箱即用。
-
-### 生产部署
+### Docker 生产部署
 
 ```bash
-# 1. 配置环境变量
+# 1. 配置环境
 cp .env.example .env
 # 编辑 .env，修改 SECRET_KEY / POSTGRES_PASSWORD / ALLOWED_HOSTS
 
-# 2. 启动全部服务
-docker compose -f docker-compose.production.yml up --build -d
+# 2. 构建并启动
+docker compose -f docker-compose.production.yml build
+docker compose -f docker-compose.production.yml up -d
 
 # 3. 创建管理员
 docker compose -f docker-compose.production.yml exec backend python manage.py createsuperuser
@@ -141,36 +115,72 @@ curl http://localhost/health/
 
 ```bash
 docker compose -f docker-compose.monitoring.yml up -d
-# Grafana → http://localhost:3000 (admin / admin)
+# Grafana  → http://localhost:3000
 # Prometheus → http://localhost:9090
+```
+
+> 首次登录 Grafana 使用 `admin` / 环境变量 `GRAFANA_PASSWORD` 的值（默认 `changeme`）。
+
+---
+
+## 项目结构
+
+```
+├── backend/                    # Django 后端
+│   ├── config/                 #   项目配置
+│   │   ├── settings/
+│   │   │   ├── base.py         #     基础配置
+│   │   │   ├── development.py  #     开发环境
+│   │   │   └── production.py   #     生产环境
+│   │   ├── urls.py             #     URL 路由
+│   │   └── exception_handler.py #   401/403 统一转换
+│   ├── auth_api/               #   JWT 认证
+│   ├── data/                   #   数据源管理
+│   ├── sync/                   #   同步任务
+│   ├── etl/                    #   ETL 流程
+│   ├── collaboration/          #   协作模块
+│   ├── analytics/              #   分析看板
+│   ├── audit/                  #   审计日志
+│   ├── common/                 #   通用工具
+│   ├── permissions/            #   权限管理
+│   └── tests/                  #   测试套件
+│
+├── frontend/                   # Vue 3 前端
+│   ├── src/
+│   │   ├── components/         #     公共组件
+│   │   ├── layouts/            #     布局
+│   │   ├── router/             #     路由 + 角色守卫
+│   │   ├── services/           #     API 服务层
+│   │   ├── stores/             #     Pinia 状态
+│   │   └── views/              #     页面视图
+│   └── vue.config.js           #     Vue CLI 配置
+│
+├── nginx/nginx.conf            # Nginx 反向代理
+├── docker-compose.production.yml
+├── docker-compose.monitoring.yml
+├── .env.example
+├── LICENSE
+└── README.md
 ```
 
 ---
 
 ## API 概览
 
-20+ Django 应用，100+ RESTful 端点，统一 JSON 响应格式：
-
-```json
-{"code": 200, "message": "Success", "data": {...}}
-```
-
 | 模块 | 前缀 | 说明 |
 |------|------|------|
 | 认证 | `/api/v1/auth/` | 登录、Token 刷新、用户信息、登出 |
 | 数据源 | `/api/v1/datasources/` | 连接管理、测试、健康检查 |
-| 同步任务 | `/api/v1/sync-tasks/` | 配置、启用/禁用、手动执行、历史 |
+| 同步任务 | `/api/v1/sync-tasks/` | 配置、启用/禁用、手动执行 |
 | 执行监控 | `/api/v1/executions/` | 执行记录、统计、趋势 |
 | ETL 流程 | `/api/v1/etl-flows/` | 流程 CRUD、验证、设计 |
 | ETL 运行 | `/api/v1/etl-runs/` | 运行触发、详情、画布状态 |
 | 分析看板 | `/api/v1/dashboards/` | 仪表板管理 |
 | Widget | `/api/v1/widgets/` | 图表组件详情与数据 |
 | 工作空间 | `/api/v1/workspaces/` | 协作空间管理 |
-| 协作 | `/api/` | 任务、成员、资源、评论 |
 | 数据分析 | `/api/v1/data/` | 数据查询、导出 |
 | 血缘分析 | `/api/v1/analysis/` | 字段血缘、性能分析 |
 | 系统监控 | `/api/v1/monitoring/` | 健康检查、系统指标 |
-| 安全 | `/api/v1/security/` | 组织、凭证管理 |
 | 调度 | `/api/v1/schedules/` | Cron 定时任务 |
 | 通知 | `/api/v1/notifications/` | 告警通知配置 |
 | 部门隔离 | `/api/v1/department-isolation-policies/` | 数据隔离策略 |
@@ -180,21 +190,17 @@ docker compose -f docker-compose.monitoring.yml up -d
 | 健康 | `/health/` | 系统健康检查 |
 | 指标 | `/metrics/` | Prometheus 指标 |
 
-**在线文档**：[Swagger UI](http://localhost:8000/api/docs/swagger/) · [ReDoc](http://localhost:8000/api/docs/redoc/) · [OpenAPI Schema](http://localhost:8000/api/schema/)
+> **在线文档**：开发环境访问 [Swagger UI](http://localhost:8000/api/docs/swagger/) · [ReDoc](http://localhost:8000/api/docs/redoc/)。生产环境默认关闭（`ENABLE_API_DOCS=False`）。
 
 ---
 
 ## 权限体系 (RBAC)
 
-本系统实现了完整的四阶段 RBAC 权限治理，提供三级角色模型：
-
-| 角色 | 权限范围 | 说明 |
-|------|----------|------|
-| **admin** | 全部权限 | 超级管理员，可访问所有模块和操作 |
-| **developer** | 除删除/审计外的全权限 | 开发人员，可创建/编辑，不可删除生产资源 |
-| **viewer** | 仅查看 + 评论 | 观察员，只读访问，可发表评论 |
-
-### 权限矩阵
+| 角色 | 说明 |
+|------|------|
+| **admin** | 超级管理员，可访问所有模块和操作 |
+| **developer** | 开发人员，可创建/编辑，不可删除生产资源 |
+| **viewer** | 观察员，只读访问，可发表评论 |
 
 | 操作 | 权限码 | admin | developer | viewer |
 |------|--------|:-----:|:---------:|:------:|
@@ -208,131 +214,49 @@ docker compose -f docker-compose.monitoring.yml up -d
 | 审计日志 | `audit:view` | ✅ | ❌ | ❌ |
 | 系统设置 | 仅 admin | ✅ | ❌ | ❌ |
 
-权限框架统一使用 `PermissionMixin`（Django 普通 View）和 `RBACPermission`（DRF），不再有任何散落的 `if not has_permission(...)` 检查。
-
----
-
-## 项目结构
-
-```
-├── backend/                           # Django 后端
-│   ├── config/                        #   项目配置 (settings / urls / wsgi / asgi)
-│   │   └── settings/
-│   │       ├── base.py                #     基础配置（所有环境共用）
-│   │       ├── development.py         #     开发环境
-│   │       └── production.py          #     生产环境
-│   ├── access_control/                #   访问控制（部门隔离策略 / 资源访问规则）
-│   ├── analysis/                      #   数据分析（血缘 / 性能）
-│   ├── analytics/                     #   分析看板（仪表板 / Widget）
-│   ├── announcements/                 #   公告管理
-│   ├── audit/                         #   审计日志 + 中间件
-│   ├── auth_api/                      #   JWT 认证（登录 / 刷新 / 登出）
-│   ├── collaboration/                 #   协作模块（工作空间 / 任务 / 成员 / 资源 / 评论）
-│   ├── common/                        #   通用工具（响应 / 中间件 / Mixin）
-│   ├── data/                          #   数据源管理（连接 / 测试 / 健康检查）
-│   ├── etl/                           #   ETL 流程（设计器 / 运行引擎 / 调度器）
-│   ├── execution/                     #   执行监控
-│   ├── monitoring/                    #   系统监控
-│   ├── notification/                  #   通知服务
-│   ├── permissions/                   #   权限管理（常量 / 装饰器 / DRF 权限类）
-│   ├── schedule/                      #   任务调度
-│   ├── security/                      #   安全模块
-│   ├── sync/                          #   同步任务 + 执行监控
-│   ├── tests/                         #   测试套件（290 tests）
-│   ├── logs/                          #   日志目录
-│   ├── manage.py                      #   Django CLI
-│   ├── requirements.txt               #   Python 依赖
-│   ├── Dockerfile                     #   后端容器
-│   ├── .env.example                   #   环境变量模板
-│   └── create_admin.py                #   初始化管理员脚本
-│
-├── frontend/                          # Vue 3 前端
-│   ├── src/
-│   │   ├── components/                #     公共组件
-│   │   ├── composables/               #     组合式函数
-│   │   ├── config/                    #     配置（菜单 / 路由映射）
-│   │   ├── layouts/                   #     布局组件
-│   │   ├── router/                    #     路由（角色守卫 + 懒加载）
-│   │   ├── services/                  #     API 服务层（21 个模块）
-│   │   ├── stores/                    #     Pinia 状态管理
-│   │   ├── styles/                    #     全局样式（SCSS）
-│   │   ├── utils/                     #     工具函数（权限 / 请求 / 错误处理）
-│   │   └── views/                     #     页面视图（35+ 组件）
-│   ├── __tests__/                     #     前端测试
-│   ├── public/                        #     静态资源
-│   ├── vue.config.js                  #     Vue CLI 配置（代理 / 构建）
-│   ├── Dockerfile                     #     前端容器
-│   └── package.json                   #     Node 依赖
-│
-├── docs/                              # 技术文档
-├── nginx/nginx.conf                   # Nginx 反向代理配置
-├── prometheus.yml                     # Prometheus 采集配置
-├── docker-compose.production.yml      # 生产 Docker 编排
-├── docker-compose.monitoring.yml      # 监控 Docker 编排
-├── .env.example                       # 环境变量模板
-├── LICENSE                            # MIT 许可证
-└── README.md                          # 本文件
-```
-
 ---
 
 ## 环境变量
 
 ```bash
-cp .env.example .env                  # 复制模板并编辑
+cp .env.example .env
 ```
 
 | 变量 | 说明 | 示例 |
 |------|------|------|
-| `DJANGO_SETTINGS_MODULE` | 配置模块路径 | `config.settings.production` |
-| `SECRET_KEY` | Django 密钥（必填，生产无值抛错） | 64 位随机字符串 |
+| `DJANGO_SETTINGS_MODULE` | 配置模块 | `config.settings.production` |
+| `SECRET_KEY` | Django 密钥（必填） | `secrets.token_urlsafe(50)` |
 | `DEBUG` | 调试模式 | `False`（生产） |
 | `ALLOWED_HOSTS` | 允许域名（逗号分隔） | `localhost,example.com` |
-| `DATABASE_TYPE` | 数据库类型 | `postgres` 或 `sqlite` |
+| `POSTGRES_HOST` | 数据库主机 | `db`（Docker）或 `localhost` |
 | `POSTGRES_DB` | 数据库名 | `datamanagement` |
 | `POSTGRES_USER` | 数据库用户 | `dmpuser` |
-| `POSTGRES_PASSWORD` | 数据库密码 | 强密码 |
-| `POSTGRES_HOST` | 数据库主机 | `localhost` |
-| `POSTGRES_PORT` | 数据库端口 | `5432` |
-| `REDIS_HOST` | Redis 主机 | `localhost` |
-| `REDIS_PORT` | Redis 端口 | `6379` |
-| `CORS_ALLOWED_ORIGINS` | 跨域白名单 | `http://localhost:8082,https://your.domain` |
-| `CELERY_BROKER_URL` | Celery 消息队列 | `redis://localhost:6379/1` |
-| `CELERY_RESULT_BACKEND` | Celery 结果后端 | `redis://localhost:6379/2` |
-| `VUE_APP_API_URL` | 前端 API 地址（仅 Docker） | `http://backend:8000` |
-| `SECURE_SSL_REDIRECT` | HTTPS 强制跳转 | `True` |
-| `EMAIL_BACKEND` | 邮件后端 | `django.core.mail.backends.smtp.EmailBackend` |
+| `POSTGRES_PASSWORD` | 数据库密码 | 强随机密码 |
+| `REDIS_HOST` | Redis 主机 | `redis`（Docker）或 `localhost` |
+| `CORS_ALLOWED_ORIGINS` | 跨域白名单 | `http://your-ip` |
+| `CSRF_TRUSTED_ORIGINS` | CSRF 信任源 | `http://your-ip` |
+| `ENABLE_API_DOCS` | 开放 API 文档 | `False`（生产默认） |
+| `SECURE_SSL_REDIRECT` | HTTPS 强制跳转 | `False`（HTTP） / `True`（HTTPS） |
+| `NGINX_PORT` | 对外端口 | `80` |
 
 ---
 
 ## 测试
 
 ```bash
-# 后端全量测试（290 tests）
+# 后端
 cd backend
-python manage.py test --verbosity=1
+python manage.py test
 
-# 运行指定测试套件
-python manage.py test tests.test_rbac
-python manage.py test tests.test_sync
-python manage.py test tests.test_execution
-python manage.py test tests.test_access_control_permissions
-python manage.py test tests.test_drf_permissions
-python manage.py test tests.test_permission_migration
-
-# 前端测试
+# 前端
 cd frontend
-npm run test                                 # Vitest
-
-# 前端代码检查
-npm run lint                                 # ESLint
+npm run test
+npm run lint
 ```
 
 ---
 
 ## 常用命令
-
-### 后端
 
 ```bash
 # 数据库迁移
@@ -342,154 +266,38 @@ python manage.py migrate
 # 创建管理员
 python manage.py createsuperuser
 
-# 收集静态文件
-python manage.py collectstatic --noinput
+# 生产启动
+gunicorn config.wsgi:application -w 4 -b 0.0.0.0:8000
 
-# 生成 API Schema
-python manage.py spectacular --file schema.yml
-
-# Celery Worker
+# Celery
 celery -A config worker -l info -P gevent
-
-# Celery Beat
 celery -A config beat -l info
 
-# 生产启动（Gunicorn）
-gunicorn config.wsgi:application -w 4 -b 0.0.0.0:8000
+# Docker
+docker compose -f docker-compose.production.yml ps
+docker compose -f docker-compose.production.yml logs -f backend
+docker compose -f docker-compose.production.yml restart
+docker compose -f docker-compose.production.yml down
 ```
-
-### 前端
-
-```bash
-npm run dev                                   # 开发服务器（localhost:8082）
-npm run build                                 # 生产构建 → dist/
-```
-
----
-
-## 文档索引
-
-| 文档 | 内容 |
-|------|------|
-| [后端开发](docs/backend.md) | API 模块、目录结构、设计模式 |
-| [前端开发](docs/frontend.md) | 组件体系、Mock 模式、性能优化 |
-| [认证授权](docs/auth.md) | JWT 生命周期、RBAC 权限模型、Token 刷新 |
-| [运行时引擎](docs/runtime.md) | ETL 执行流程、拓扑排序、Dispatcher/Executor |
-| [监控运维](docs/monitoring.md) | Prometheus 指标、Grafana 面板、告警配置 |
-| [部署指南](docs/deployment.md) | Docker 部署、环境变量、CI/CD |
-| [云部署](docs/cloud-deployment.md) | Ubuntu 生产环境完整部署流程 |
-| [API 参考](docs/api.md) | 完整接口文档与请求/响应示例 |
-| [API 日志](docs/API_LOGGING_README.md) | 请求追踪、日志轮转、性能监控 |
-| [前端测试](frontend/TEST_GUIDE.md) | Vitest 组件/工具函数测试指南 |
-
----
-
-## 常见问题
-
-### 后端
-
-**端口冲突？**
-```bash
-python manage.py runserver 127.0.0.1:8001    # 改用其他端口
-# 同时修改 frontend/vue.config.js 中 proxy target
-```
-
-**前端 API 返回 401 / 403？**
-- 确认后端 Django 已启动
-- 确认登录后 `localStorage` 中有 `token` 和 `auth_role`
-- 检查 `frontend/vue.config.js` 中代理目标端口与后端一致
-- 未登录状态下访问受保护接口会返回 403（RBAC 预期行为）
-
-**数据库切换？**
-- 编辑 `.env` 中 `DATABASE_TYPE=sqlite`（本地开发）
-- 生产环境设置 `DATABASE_TYPE=postgres` 并配置 PostgreSQL 连接参数
-
-**邮件测试无输出？**
-- 默认使用控制台后端（`django.core.mail.backends.console.EmailBackend`）
-- 邮件内容打印到后端 stdout
-- 生产环境在 `.env` 中配置 SMTP 参数
-
-**监控指标 `unavailable`？**
-```bash
-pip install psutil                            # 可选系统指标采集
-```
-
----
-
-## 贡献指南
-
-### 分支策略
-
-```
-main            # 生产分支（只接受 PR）
-├── develop     # 开发分支
-│   ├── feature/xxx
-│   ├── fix/xxx
-│   └── release/x.x.x
-```
-
-### 提交规范
-
-```
-feat: 新增数据血缘分析功能
-fix: 修复数据源密码加密异常
-refactor: 重构权限框架为统一 RBACPermission
-test: 新增 collaboration 模块权限测试
-docs: 更新 API 文档
-```
-
-### 开发流程
-
-1. Fork 项目并创建特性分支：`git checkout -b feature/your-feature`
-2. 编写代码，确保通过测试：`python manage.py test && npm run lint && npm run build`
-3. 提交代码：`git commit -m 'feat: 你的功能描述'`
-4. 推送分支：`git push origin feature/your-feature`
-5. 创建 Pull Request 到 `develop` 分支
-6. PR 通过 CI 后合并
-
-### 代码规范
-
-- **Python**: PEP 8，使用 `flake8` / `pylint` 检查
-- **Vue/Vite**: ESLint + vue3-essential 规则
-- **测试**: 新功能必须包含测试，后端使用 Django TestCase，前端使用 Vitest
-- **权限**: 所有新 API 必须通过 `PermissionMixin` 或 `RBACPermission` 添加权限检查
 
 ---
 
 ## 安全
 
-### 已实施的安全措施
-
-- ✅ JWT Token 轮转与黑名单
-- ✅ 数据源密码 Fernet 加密
-- ✅ X-Role 头不信任（无法伪造角色）
-- ✅ 未认证请求默认拒绝（DRF `IsAuthenticated` + PermissionMixin）
-- ✅ XSS / Clickjacking / MIME Sniffing 防护头
-- ✅ HSTS (31536000s + subdomains + preload)
-- ✅ CORS 白名单模式（生产环境）
-- ✅ Session Cookie / CSRF Cookie Secure
-- ✅ HTTPS 强制跳转（生产环境可配置）
-- ✅ 审计日志全链路 trace_id 追踪
-
-### 生产环境安全检查清单
-
-```bash
-# 确认以下环境变量已正确设置
-DEBUG=False
-SECRET_KEY=<随机64位字符串>
-ALLOWED_HOSTS=<你的域名>
-CORS_ALLOWED_ORIGINS=https://<你的前端域名>
-SECURE_SSL_REDIRECT=True
-SESSION_COOKIE_SECURE=True
-CSRF_COOKIE_SECURE=True
-```
+| 措施 | 状态 |
+|------|:----:|
+| JWT Token 轮转与黑名单 | ✅ |
+| 未认证请求默认拒绝（401） | ✅ |
+| DRF 全局 `IsAuthenticated` | ✅ |
+| CORS 白名单模式 | ✅ |
+| XSS / Clickjacking / MIME Sniffing 防护头 | ✅ |
+| 审计日志全链路 trace_id | ✅ |
+| API 文档生产环境默认关闭 | ✅ |
+| 无默认管理员密码 | ✅ |
+| `.env` 不入 Git | ✅ |
 
 ---
 
 ## License
 
-本项目基于 MIT License 开源。详见 [LICENSE](LICENSE) 文件。
-
----
-
-**最后更新**: 2026-05-28 · **版本**: v1.0.0-rc1 · **测试状态**: 290 tests OK
+MIT License — 详见 [LICENSE](LICENSE) 文件。
