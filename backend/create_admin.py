@@ -1,13 +1,13 @@
 """启动时自动创建默认管理员用户"""
 import os
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'config.settings.development')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'config.settings.production')
 
 import django
 django.setup()
 
 from django.contrib.auth.models import User
 
-DJANGO_SETTINGS = os.environ.get('DJANGO_SETTINGS_MODULE', 'config.settings.development')
+DJANGO_SETTINGS = os.environ.get('DJANGO_SETTINGS_MODULE', 'config.settings.production')
 admin_user = os.environ.get('ADMIN_USER', 'admin')
 admin_password = os.environ.get('ADMIN_PASSWORD', 'admin123')
 admin_email = os.environ.get('ADMIN_EMAIL', 'admin@bigdata.com')
