@@ -106,7 +106,8 @@ python -m venv .venv
 
 pip install -r requirements.txt
 python manage.py migrate
-python create_admin.py                           # 默认管理员 admin / admin123
+export DJANGO_SUPERUSER_USERNAME=admin DJANGO_SUPERUSER_PASSWORD=<your-password> DJANGO_SUPERUSER_EMAIL=admin@local.dev
+python create_admin.py
 python manage.py runserver 127.0.0.1:8000
 
 # 2. 启动前端（新终端）
@@ -115,7 +116,7 @@ npm install
 npm run dev                                      # http://localhost:8082
 ```
 
-访问 http://localhost:8082 使用 `admin / admin123` 登录。
+访问 http://localhost:8082 使用刚创建的管理员账号登录。
 
 前端已通过 `vue.config.js` 配置 `/api` 代理到 `http://127.0.0.1:8000`，开箱即用。
 
@@ -129,11 +130,11 @@ cp .env.example .env
 # 2. 启动全部服务
 docker compose -f docker-compose.production.yml up --build -d
 
-# 3. 验证
+# 3. 创建管理员
+docker compose -f docker-compose.production.yml exec backend python manage.py createsuperuser
+
+# 4. 验证
 curl http://localhost/health/
-curl -X POST http://localhost/api/v1/auth/login/ \
-     -H "Content-Type: application/json" \
-     -d '{"username":"admin","password":"admin123"}'
 ```
 
 ### 监控栈（可选）

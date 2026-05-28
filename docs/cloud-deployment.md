@@ -99,18 +99,16 @@ docker compose -f docker-compose.production.yml exec backend python manage.py mi
 
 ## 7. Create Admin User
 
-Auto-created by `create_admin.py` at startup:
-- Username: `admin`
-- Password: `admin123`
-
-Change password after first login:
-```bash
-docker compose -f docker-compose.production.yml exec backend python manage.py changepassword admin
-```
-
-Or create new superuser:
+Interactive:
 ```bash
 docker compose -f docker-compose.production.yml exec backend python manage.py createsuperuser
+```
+
+Or via environment variables (set in `.env` before starting):
+```bash
+DJANGO_SUPERUSER_USERNAME=admin
+DJANGO_SUPERUSER_PASSWORD=<strong-password>
+DJANGO_SUPERUSER_EMAIL=admin@example.com
 ```
 
 ## 8. Verify Deployment
@@ -118,18 +116,16 @@ docker compose -f docker-compose.production.yml exec backend python manage.py cr
 ```bash
 # Health check
 curl http://localhost/health/
-# → {"status":"ok","version":"1.0.0","services":{"db":"ok","redis":"ok"}}
+# → {"status":"ok"}
 
-# Swagger
-curl http://localhost/api/docs/swagger/
+# Dashboard
+curl -s -o /dev/null -w "%{http_code}" http://localhost/
+# → 200
 
-# Login
+# Login (after creating admin user)
 curl -X POST http://localhost/api/v1/auth/login/ \
   -H "Content-Type: application/json" \
-  -d '{"username":"admin","password":"admin123"}'
-
-# Dashboard (browser)
-http://your-server-ip/
+  -d '{"username":"<your-username>","password":"<your-password>"}'
 ```
 
 ## 9. View Logs

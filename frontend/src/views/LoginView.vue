@@ -54,7 +54,7 @@
       </el-form>
 
       <div class="login-footer">
-        <span>测试账号：admin / admin123</span>
+        <span>协同数据管理平台</span>
       </div>
     </div>
   </div>
@@ -72,8 +72,8 @@ const formRef = ref(null)
 const loading = ref(false)
 
 const form = reactive({
-  username: 'admin',
-  password: 'admin123'
+  username: '',
+  password: ''
 })
 
 const rules = {
