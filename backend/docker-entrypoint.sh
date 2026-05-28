@@ -1,24 +1,20 @@
 #!/bin/sh
 set -e
 
-echo "[entrypoint] Running database migrations..."
-python manage.py migrate --noinput
+# 仅 web/backend 容器需要执行 migrate / collectstatic / create_admin。
+# celery_worker / celery_beat 共享同一个镜像，靠环境变量 RUN_DJANGO_INIT 跳过初始化。
+if [ "${RUN_DJANGO_INIT:-true}" = "true" ]; then
+    echo "[entrypoint] Running database migrations..."
+    python manage.py migrate --noinput
 
-echo "[entrypoint] Running collectstatic..."
-python manage.py collectstatic --noinput
+    echo "[entrypoint] Running collectstatic..."
+    python manage.py collectstatic --noinput
 
-echo "[entrypoint] Checking admin user..."
-python create_admin.py
+    echo "[entrypoint] Checking admin user..."
+    python create_admin.py || true
+else
+    echo "[entrypoint] RUN_DJANGO_INIT=false, skipping migrate/collectstatic/admin."
+fi
 
-echo "[entrypoint] Starting Gunicorn..."
-exec gunicorn config.wsgi:application \
-    --bind 0.0.0.0:8000 \
-    --workers 4 \
-    --timeout 120 \
-    --graceful-timeout 30 \
-    --keep-alive 5 \
-    --max-requests 1000 \
-    --max-requests-jitter 100 \
-    --access-logfile - \
-    --error-logfile - \
-    --log-level info
+echo "[entrypoint] exec: $@"
+exec "$@"

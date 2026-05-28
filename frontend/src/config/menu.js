@@ -19,7 +19,7 @@ export const sidebarSections = [
     title: '数据治理',
     items: [
       { id: 'etlFlows', label: 'ETL 流程', route: 'etlFlows', icon: 'Connection' },
-      { id: 'flowDesigner', label: '流程设计器', route: 'flowDesigner', icon: 'ApartmentOutlined', roles: ['admin', 'developer'] },
+      { id: 'flowDesignerEntry', label: '流程设计器', route: 'flowDesignerEntry', icon: 'ApartmentOutlined', roles: ['admin', 'developer'] },
       { id: 'cleanDesigner', label: '数据清洗', route: 'cleanDesigner', icon: 'ExperimentOutlined', roles: ['admin', 'developer'] },
       { id: 'resourceQuota', label: '资源配额', route: 'resourceQuota', icon: 'DashboardOutlined', roles: ['admin', 'developer'] },
       { id: 'reportVersion', label: '报表版本', route: 'reportVersion', icon: 'LineChartOutlined', roles: ['admin', 'developer'] },
@@ -99,7 +99,7 @@ export const pageToPath = {
   exportShare:                  '/export-share',
   monitor:                      '/monitor',
   alarm:                        '/alarm',
-  flowDesigner:                 '/flow-designer',
+  flowDesignerEntry:            '/flow-designer-entry',
   etlFlows:                     '/etl-flows',
   myAnnouncements:              '/my-announcements',
 }
@@ -129,7 +129,7 @@ export const pathToPage = {
   '/export-share':                    'exportShare',
   '/monitor':                         'monitor',
   '/alarm':                           'alarm',
-  '/flow-designer':                   'flowDesigner',
   '/etl-flows':                       'etlFlows',
+  '/flow-designer-entry':             'flowDesignerEntry',
   '/my-announcements':                'myAnnouncements',
 }

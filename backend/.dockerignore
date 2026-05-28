@@ -1,21 +1,67 @@
+# Env / secrets
 .env
 .env.local
+.env.*
+
+# Local SQLite databases — 生产用 PostgreSQL，禁止打包进镜像
 *.sqlite3
-db.sqlite3-journal
+*.sqlite3-journal
+db.sqlite3
+
+# Python caches
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 .venv/
 venv/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Logs / runtime artifacts
 logs/
+*.log
+server_err.txt
+server_out.txt
+
+# Static / media — 由 collectstatic / 用户上传产生，不应进镜像
 staticfiles/
 media/
+
+# Local test fixtures
+test_file.csv
+test_*.csv
+tests/__pycache__/
+
+# Dev-only scripts
+start_server.bat
+start_server.sh
+
+# Build / packaging
+build/
+dist/
+
+# Git
 .git/
 .gitignore
+.gitattributes
+
+# Docker
 .dockerignore
 Dockerfile
-docker-compose*
+docker-compose*.yml
+
+# Docs
 *.md
+docs/
+
+# IDE
 .idea/
 .vscode/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

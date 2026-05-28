@@ -25,7 +25,11 @@ const routes = [
       },
       { path: 'etl-flows/:id/design', name: 'etlFlowDesign', component: () => import('@/views/etl/FlowDesigner.vue'), meta: { title: '流程设计器', roles: ['admin', 'developer'] } },
       { path: 'etl-flows/:id/run/:runId', name: 'etlFlowRuntime', component: () => import('@/views/etl/FlowRuntime.vue'), meta: { title: '流程运行', roles: ['admin', 'developer'] } },
-      { path: 'flow-designer', name: 'flowDesigner', component: () => import('@/views/etl/FlowDesigner.vue'), meta: { title: '流程设计器', roles: ['admin', 'developer'] } },
+      // 流程设计器菜单入口（不直接打开设计器，而是引导用户先选流程）
+      { path: 'flow-designer-entry', name: 'flowDesignerEntry', component: () => import('@/views/etl/FlowDesignerEntry.vue'), meta: { title: '流程设计器', roles: ['admin', 'developer'] } },
+      // 旧入口兼容：/flow-designer 与 /flow-designer/:id 统一重定向
+      { path: 'flow-designer', redirect: '/flow-designer-entry' },
+      { path: 'flow-designer/:id', redirect: to => `/etl-flows/${to.params.id}/design` },
       { path: 'resource-quota', name: 'resourceQuota', component: () => import('@/views/resourcequota.vue'), meta: { title: '资源配额', roles: ['admin', 'developer'] } },
       { path: 'report-version', name: 'reportVersion', component: () => import('@/views/ReportVersion.vue'), meta: { title: '报表版本', roles: ['admin', 'developer'] } },
       { path: 'visualization-analysis', name: 'visualizationAnalysis', component: () => import('@/views/VisualizationAnalysis.vue'), meta: { title: '可视化分析', roles: ['admin', 'developer'] } },

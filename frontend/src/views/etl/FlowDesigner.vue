@@ -145,6 +145,13 @@ function goBack() { router.push('/etl-flows') }
 
 // ===== 初始化：加载 + 草稿恢复 =====
 onMounted(async () => {
+  // /flow-designer 菜单项无 :id 参数，flowId=NaN 时跳到列表页让用户先选流程，
+  // 避免发起 GET /api/v1/etl-flows/NaN/ 触发 404。
+  if (!isValidFlow.value) {
+    ElMessage.info('请先在列表中选择要设计的流程')
+    router.replace('/etl-flows')
+    return
+  }
   try {
     await designer.loadFlow()
     serverUpdatedAt.value = new Date().toISOString()

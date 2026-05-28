@@ -18,7 +18,6 @@ COPY docker-entrypoint.sh .
 RUN chmod +x docker-entrypoint.sh
 
 RUN mkdir -p logs staticfiles media
-RUN python manage.py collectstatic --noinput || true
 
 EXPOSE 8000
 

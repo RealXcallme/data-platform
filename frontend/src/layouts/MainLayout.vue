@@ -20,35 +20,9 @@
         </div>
       </div>
 
-      <nav class="header-center">
-        <a
-          v-for="item in navItems"
-          :key="item.id"
-          href="#"
-          class="nav-link"
-          :class="{ active: currentNav === item.id }"
-          @click.prevent="currentNav = item.id"
-          :aria-current="currentNav === item.id ? 'page' : undefined"
-        >
-          {{ item.label }}
-        </a>
-      </nav>
+      
 
       <div class="header-right">
-        <button class="header-btn" aria-label="Search">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8" />
-            <path d="m21 21-4.35-4.35" />
-          </svg>
-        </button>
-
-        <button class="header-btn notification-btn" aria-label="Notifications">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
-            <path d="m13.73 21 3.77-2.25-3.77-2.25" />
-          </svg>
-          <span class="notification-badge">3</span>
-        </button>
 
         <div class="user-menu">
           <button class="user-trigger" @click="userMenuOpen = !userMenuOpen" aria-label="User menu">
@@ -203,14 +177,7 @@ const iconMap = {
   BellOutlined: Bell,
 }
 
-const navItems = [
-  { id: 'multi-source', label: '多源数据接入' },
-  { id: 'etl', label: 'ETL清洗' },
-  { id: 'schedule', label: '任务调度' },
-  { id: 'visualization', label: '可视化分析' },
-  { id: 'permission', label: '权限管理' },
-  { id: 'collaboration', label: '团队协同' },
-]
+
 
 const pageTitles = computed(() => {
   const result = {}
