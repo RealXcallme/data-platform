@@ -1,0 +1,92 @@
+[
+  {
+    "method": "GET",
+    "endpoint": "/api/v1/announcements/list",
+    "description": "获取公告列表",
+    "timestamp": "2026-05-24T23:05:15.767005",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/v1/announcements/",
+    "description": "创建公告",
+    "timestamp": "2026-05-24T23:05:15.773890",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/v1/audit/logs",
+    "description": "获取审计日志",
+    "timestamp": "2026-05-24T23:05:15.777726",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/v1/audit/create",
+    "description": "创建审计日志",
+    "timestamp": "2026-05-24T23:05:15.803381",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/v1/execution/tasks",
+    "description": "获取执行任务",
+    "timestamp": "2026-05-24T23:05:15.807044",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/v1/execution/create",
+    "description": "创建执行任务",
+    "timestamp": "2026-05-24T23:05:15.818440",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/v1/orchestration/workflows",
+    "description": "获取工作流列表",
+    "timestamp": "2026-05-24T23:05:15.834014",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "POST",
+    "endpoint": "/api/v1/orchestration/workflows/create",
+    "description": "创建工作流",
+    "timestamp": "2026-05-24T23:05:15.849525",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/v1/permissions/check",
+    "description": "检查权限",
+    "timestamp": "2026-05-24T23:05:15.853077",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  },
+  {
+    "method": "GET",
+    "endpoint": "/api/v1/permissions/preview",
+    "description": "权限预览",
+    "timestamp": "2026-05-24T23:05:15.865704",
+    "status": "ERROR",
+    "message": "Connection failed - server not running",
+    "success": false
+  }
+]

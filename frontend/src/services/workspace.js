@@ -1,0 +1,25 @@
+import request from '@/utils/request'
+
+export const workspaceService = {
+  list: (params) => request.get('/workspaces/', { params }),
+  get: (id) => request.get(`/workspaces/${id}/`),
+  create: (data) => request.post('/workspaces/', data),
+  update: (id, data) => request.put(`/workspaces/${id}/`, data),
+  delete: (id) => request.delete(`/workspaces/${id}/`),
+  listMembers: (wsId) => request.get(`/workspaces/${wsId}/members/`),
+  addMember: (wsId, data) => request.post(`/workspaces/${wsId}/members/`, data),
+  removeMember: (wsId, memberId) => request.delete(`/workspaces/${wsId}/members/${memberId}/`),
+  listAnnouncements: (wsId, params) => request.get(`/workspaces/${wsId}/announcements/`, { params }),
+  createAnnouncement: (wsId, data) => request.post(`/workspaces/${wsId}/announcements/`, data),
+  updateAnnouncement: (wsId, annId, data) => request.put(`/workspaces/${wsId}/announcements/${annId}/`, data),
+  deleteAnnouncement: (wsId, annId) => request.delete(`/workspaces/${wsId}/announcements/${annId}/`),
+  listComments: (wsId, params) => request.get(`/workspaces/${wsId}/comments/`, { params }),
+  createComment: (wsId, data) => request.post(`/workspaces/${wsId}/comments/`, data),
+  listTasks: (wsId, params) => request.get(`/workspaces/${wsId}/tasks/`, { params }),
+  createTask: (wsId, data) => request.post(`/workspaces/${wsId}/tasks/`, data),
+  updateTask: (wsId, taskId, data) => request.put(`/workspaces/${wsId}/tasks/${taskId}/`, data),
+  deleteTask: (wsId, taskId) => request.delete(`/workspaces/${wsId}/tasks/${taskId}/`),
+  listResources: (wsId) => request.get(`/workspaces/${wsId}/resources/`),
+  createResource: (wsId, data) => request.post(`/workspaces/${wsId}/resources/`, data),
+  deleteResource: (wsId, resId) => request.delete(`/workspaces/${wsId}/resources/${resId}/`),
+}

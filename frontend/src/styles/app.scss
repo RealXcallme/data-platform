@@ -1,0 +1,803 @@
+@import './theme.scss';
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    font-size: 13px;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    background-color: $bg-secondary;
+    color: $text-primary;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  #app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  button {
+    cursor: pointer;
+    outline: none;
+    border: none;
+    font-family: inherit;
+    transition: all $transition-normal;
+  }
+
+  input, select, textarea {
+    font-family: inherit;
+    outline: none;
+    transition: all $transition-normal;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+    transition: all $transition-normal;
+  }
+
+  ul, ol {
+    list-style: none;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: $gray-100;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: $gray-300;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: $gray-400;
+  }
+}
+
+@layer utilities {
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  .focus-visible {
+    outline: 2px solid $primary-500;
+    outline-offset: 2px;
+  }
+
+  .text-ellipsis {
+    @include text-ellipsis;
+  }
+
+  .flex-center {
+    @include flex-center;
+  }
+
+  .flex-between {
+    @include flex-between;
+  }
+
+  .glass-effect {
+    @include glass-effect;
+  }
+
+  .animate-fade-in {
+    animation: $animate-fade-in;
+  }
+
+  .animate-slide-up {
+    animation: $animate-slide-up;
+  }
+
+  .animate-slide-in-right {
+    animation: $animate-slide-in-right;
+  }
+
+  .animate-scale-in {
+    animation: $animate-scale-in;
+  }
+}
+
+@layer components {
+  .btn {
+    @include button-base;
+  }
+
+  .btn-primary {
+    background: $gradient-primary;
+    color: $text-inverse;
+    box-shadow: $shadow-primary;
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background: $gradient-primary-hover;
+    box-shadow: $shadow-primary-hover;
+    transform: translateY(-1px);
+  }
+
+  .btn-primary:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .btn-secondary {
+    background: $bg-primary;
+    color: $gray-700;
+    border: 1px solid $gray-200;
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background: $bg-secondary;
+    border-color: $gray-300;
+    box-shadow: $shadow-sm;
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: $primary-600;
+    border: 1px solid $primary-500;
+  }
+
+  .btn-outline:hover:not(:disabled) {
+    background: $primary-50;
+  }
+
+  .btn-danger {
+    background: $gradient-danger;
+    color: $text-inverse;
+    box-shadow: $shadow-danger;
+  }
+
+  .btn-danger:hover:not(:disabled) {
+    background: $gradient-danger-hover;
+    box-shadow: $shadow-danger-hover;
+  }
+
+  .btn-success {
+    background: $gradient-success;
+    color: $text-inverse;
+    box-shadow: $shadow-success;
+  }
+
+  .btn-success:hover:not(:disabled) {
+    background: $gradient-success-hover;
+    box-shadow: $shadow-success-hover;
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: $gray-500;
+  }
+
+  .btn-ghost:hover:not(:disabled) {
+    background: $bg-tertiary;
+    color: $gray-700;
+  }
+
+  .btn-warning {
+    background: $gradient-warning;
+    color: $text-inverse;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+  }
+
+  .btn-warning:hover:not(:disabled) {
+    background: linear-gradient(135deg, $warning-600 0%, $warning-700 100%);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
+  }
+
+  .btn-sm {
+    padding: $spacing-xs $spacing-lg;
+    font-size: $font-sm;
+    height: $btn-height-sm;
+  }
+
+  .btn-lg {
+    padding: $spacing-lg $spacing-2xl;
+    font-size: $font-lg;
+    height: $btn-height-lg;
+  }
+
+  .btn-block {
+    width: 100%;
+  }
+
+  .btn-disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+
+  .card {
+    @include card-base;
+    padding: $spacing-lg;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: $spacing-xl;
+    padding-bottom: $spacing-lg;
+    border-bottom: 1px solid $border-light;
+  }
+
+  .card-title {
+    font-size: $font-lg;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin: 0 0 $spacing-xs 0;
+  }
+
+  .card-subtitle {
+    font-size: $font-sm;
+    color: $text-secondary;
+    margin: 0;
+  }
+
+  .card-body {
+    padding: $spacing-lg 0;
+  }
+
+  .card-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: $spacing-md;
+    padding-top: $spacing-lg;
+    border-top: 1px solid $border-light;
+  }
+
+  .form-group {
+    margin-bottom: $spacing-xl;
+  }
+
+  .form-label {
+    display: block;
+    font-size: $font-base;
+    font-weight: $font-weight-medium;
+    color: $gray-700;
+    margin-bottom: $spacing-sm;
+  }
+
+  .form-control {
+    @include form-control-base;
+  }
+
+  .form-select {
+    @include form-control-base;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right $spacing-md center;
+    background-repeat: no-repeat;
+    background-size: 16px;
+    padding-right: $spacing-3xl;
+    appearance: none;
+  }
+
+  .form-textarea {
+    @include form-control-base;
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  .form-checkbox,
+  .form-radio {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    cursor: pointer;
+  }
+
+  .form-checkbox input[type="checkbox"],
+  .form-radio input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: $primary-500;
+  }
+
+  .form-hint {
+    font-size: $font-sm;
+    color: $text-muted;
+    margin-top: $spacing-xs;
+  }
+
+  .form-error {
+    font-size: $font-sm;
+    color: $error-500;
+    margin-top: $spacing-xs;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: $spacing-xs $spacing-md;
+    font-size: $font-xs;
+    font-weight: $font-weight-medium;
+    border-radius: $radius-full;
+    gap: $spacing-xs;
+  }
+
+  .badge-primary {
+    background: $primary-100;
+    color: $primary-700;
+  }
+
+  .badge-success {
+    background: $success-100;
+    color: $success-700;
+  }
+
+  .badge-warning {
+    background: $warning-100;
+    color: $warning-700;
+  }
+
+  .badge-danger {
+    background: $error-100;
+    color: $error-700;
+  }
+
+  .badge-info {
+    background: $info-100;
+    color: $info-700;
+  }
+
+  .status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    animation: $animate-pulse;
+  }
+
+  .status-indicator.online {
+    background: $success-500;
+  }
+
+  .status-indicator.offline {
+    background: $gray-400;
+  }
+
+  .status-indicator.warning {
+    background: $warning-500;
+  }
+
+  .status-indicator.error {
+    background: $error-500;
+  }
+
+  .status-indicator.checking {
+    background: $primary-500;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    background: $bg-card;
+    border-radius: $radius-lg;
+    overflow: hidden;
+    border: 1px solid $border-color;
+  }
+
+  .table th,
+  .table td {
+    padding: $spacing-md $spacing-lg;
+    text-align: left;
+    border-bottom: 1px solid $border-light;
+  }
+
+  .table th {
+    background: $bg-secondary;
+    font-weight: $font-weight-semibold;
+    color: $text-secondary;
+    font-size: $font-sm;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .table tbody tr:hover {
+    background: $bg-secondary;
+  }
+
+  .table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .table-striped tbody tr:nth-child(odd) {
+    background: $bg-secondary;
+  }
+
+  .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-sm;
+    margin-top: $spacing-xl;
+  }
+
+  .pagination button {
+    width: 36px;
+    height: 36px;
+    border: 1px solid $border-color;
+    border-radius: $radius-md;
+    background: $bg-card;
+    color: $gray-600;
+    font-size: $font-base;
+    transition: all $transition-fast;
+  }
+
+  .pagination button:hover:not(:disabled) {
+    background: $primary-50;
+    border-color: $primary-500;
+    color: $primary-600;
+  }
+
+  .pagination button.active {
+    background: $primary-500;
+    border-color: $primary-500;
+    color: $bg-card;
+  }
+
+  .pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    font-size: $font-sm;
+    color: $text-secondary;
+    margin-bottom: $spacing-xl;
+  }
+
+  .breadcrumb a {
+    color: $primary-600;
+  }
+
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+
+  .breadcrumb span:last-child {
+    color: $text-primary;
+    font-weight: $font-weight-medium;
+  }
+
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: $z-modal;
+    animation: $animate-fade-in;
+  }
+
+  .modal {
+    background: $bg-card;
+    border-radius: $radius-xl;
+    box-shadow: $shadow-2xl;
+    max-width: 500px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: $animate-slide-up;
+  }
+
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $spacing-xl;
+    border-bottom: 1px solid $border-light;
+  }
+
+  .modal-title {
+    font-size: $font-xl;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+  }
+
+  .modal-close {
+    width: 32px;
+    height: 32px;
+    border-radius: $radius-md;
+    background: $bg-tertiary;
+    border: none;
+    font-size: 20px;
+    color: $text-secondary;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all $transition-fast;
+  }
+
+  .modal-close:hover {
+    background: $gray-200;
+  }
+
+  .modal-body {
+    padding: $spacing-xl;
+  }
+
+  .modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: $spacing-lg;
+    padding: $spacing-xl;
+    border-top: 1px solid $border-light;
+  }
+
+  .toast {
+    position: fixed;
+    top: calc($header-height + $spacing-xl);
+    right: $spacing-xl;
+    padding: $spacing-lg $spacing-xl;
+    border-radius: $radius-lg;
+    box-shadow: $shadow-lg;
+    display: flex;
+    align-items: center;
+    gap: $spacing-lg;
+    z-index: $z-toast;
+    animation: $animate-slide-in-right;
+    min-width: 300px;
+    max-width: 400px;
+  }
+
+  .toast-success {
+    background: $success-50;
+    color: $success-800;
+    border-left: 4px solid $success-500;
+  }
+
+  .toast-error {
+    background: $error-50;
+    color: $error-800;
+    border-left: 4px solid $error-500;
+  }
+
+  .toast-warning {
+    background: $warning-50;
+    color: $warning-800;
+    border-left: 4px solid $warning-500;
+  }
+
+  .toast-info {
+    background: $info-50;
+    color: $info-800;
+    border-left: 4px solid $info-500;
+  }
+
+  .loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: $z-sticky;
+  }
+
+  .spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid $gray-200;
+    border-top-color: $primary-500;
+    border-radius: 50%;
+    animation: $animate-spin;
+  }
+
+  .spinner-sm {
+    width: 20px;
+    height: 20px;
+    border-width: 2px;
+  }
+
+  .progress-bar {
+    width: 100%;
+    height: 8px;
+    background: $gray-200;
+    border-radius: $radius-sm;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background: $gradient-primary;
+    border-radius: $radius-sm;
+    transition: width $animate-duration-slow;
+  }
+
+  .empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: $spacing-5xl $spacing-xl;
+    text-align: center;
+  }
+
+  .empty-state-icon {
+    width: 80px;
+    height: 80px;
+    background: $bg-tertiary;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin-bottom: $spacing-xl;
+  }
+
+  .empty-state-title {
+    font-size: $font-xl;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin-bottom: $spacing-sm;
+  }
+
+  .empty-state-text {
+    font-size: $font-base;
+    color: $text-secondary;
+    margin-bottom: $spacing-xl;
+  }
+
+  .grid {
+    display: grid;
+    gap: $spacing-xl;
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .grid-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .flex {
+    display: flex;
+  }
+
+  .flex-col {
+    flex-direction: column;
+  }
+
+  .items-center {
+    align-items: center;
+  }
+
+  .justify-center {
+    justify-content: center;
+  }
+
+  .justify-between {
+    justify-content: space-between;
+  }
+
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+
+  .gap-xs {
+    gap: $spacing-xs;
+  }
+
+  .gap-sm {
+    gap: $spacing-sm;
+  }
+
+  .gap-md {
+    gap: $spacing-md;
+  }
+
+  .gap-lg {
+    gap: $spacing-lg;
+  }
+
+  .gap-xl {
+    gap: $spacing-xl;
+  }
+
+  @media (max-width: $breakpoint-xl) {
+    .grid-5 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  @media (max-width: $breakpoint-lg) {
+    .grid-4,
+    .grid-5 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .card {
+      padding: $spacing-lg;
+    }
+  }
+
+  @media (max-width: $breakpoint-md) {
+    .grid-3,
+    .grid-4,
+    .grid-5 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .table {
+      display: block;
+      overflow-x: auto;
+    }
+    
+    .btn {
+      padding: $spacing-md $spacing-lg;
+      font-size: $font-sm;
+    }
+
+    .modal {
+      width: 95%;
+      margin: $spacing-md;
+    }
+  }
+
+  @media (max-width: $breakpoint-sm) {
+    .grid-2,
+    .grid-3,
+    .grid-4,
+    .grid-5 {
+      grid-template-columns: 1fr;
+    }
+    
+    .flex {
+      flex-direction: column;
+    }
+    
+    .card-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: $spacing-lg;
+    }
+  }
+}

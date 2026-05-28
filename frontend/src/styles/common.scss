@@ -1,0 +1,60 @@
+// ===== 通用 CSS Class =====
+// 减少页面内重复的 inline style 和 scoped CSS
+
+@import './tokens.scss';
+
+// 页面容器
+.page-container {
+  display: block;
+}
+
+// 页面卡片
+.page-card {
+  background: $bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  padding: $spacing-lg;
+}
+
+// 页面 toolbar
+.page-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-md;
+}
+
+// 搜索栏
+.page-searchbar {
+  display: flex;
+  gap: $spacing-md;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+// 文字辅助
+.text-primary   { color: $text-primary; }
+.text-secondary { color: $text-secondary; }
+.text-muted     { color: $text-muted; font-size: 13px; }
+
+// 状态点
+.status-dot {
+  width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+}
+.status-dot--success { background: $color-success; }
+.status-dot--warning { background: $color-warning; }
+.status-dot--danger  { background: $color-danger; }
+.status-dot--info    { background: $color-info; }
+
+// 表格
+.page-table {
+  border-radius: $radius-md;
+  overflow: hidden;
+}
+
+// 分页容器
+.page-pagination {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: $spacing-sm;
+}

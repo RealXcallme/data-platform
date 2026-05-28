@@ -1,0 +1,63 @@
+// RBAC 权限编码 —— 前后端统一
+// 组件内禁止硬编码 permission string，必须从此文件引用
+
+export const PERMISSIONS = {
+  DATASOURCE_VIEW:   'datasource:view',
+  DATASOURCE_CREATE: 'datasource:create',
+  DATASOURCE_UPDATE: 'datasource:update',
+  DATASOURCE_DELETE: 'datasource:delete',
+
+  SYNC_VIEW:    'sync:view',
+  SYNC_CREATE:  'sync:create',
+  SYNC_UPDATE:  'sync:update',
+  SYNC_DELETE:  'sync:delete',
+  SYNC_ENABLE:  'sync:enable',
+  SYNC_EXECUTE: 'sync:execute',
+
+  ETL_VIEW:   'etl:view',
+  ETL_CREATE: 'etl:create',
+  ETL_EDIT:   'etl:edit',
+  ETL_DELETE: 'etl:delete',
+  ETL_RUN:    'etl:run',
+
+  RUNTIME_VIEW:   'runtime:view',
+  EXECUTION_VIEW: 'execution:view',
+
+  DASHBOARD_VIEW:   'dashboard:view',
+  DASHBOARD_CREATE: 'dashboard:create',
+  DASHBOARD_UPDATE: 'dashboard:update',
+  DASHBOARD_DELETE: 'dashboard:delete',
+
+  WORKSPACE_VIEW:           'workspace:view',
+  WORKSPACE_CREATE:         'workspace:create',
+  WORKSPACE_UPDATE:         'workspace:update',
+  WORKSPACE_DELETE:         'workspace:delete',
+  WORKSPACE_MANAGE_MEMBERS: 'workspace:manage_members',
+  WORKSPACE_COMMENT:        'workspace:comment',
+  WORKSPACE_ASSIGN_TASK:    'workspace:assign_task',
+  WORKSPACE_SHARE_RESOURCE: 'workspace:share_resource',
+  AUDIT_VIEW: 'audit:view',
+}
+
+// 角色-权限映射（前端副本，用于 mock login 返回）
+export const ROLE_PERMISSIONS = {
+  admin: Object.values(PERMISSIONS),
+  developer: [
+    PERMISSIONS.DATASOURCE_VIEW, PERMISSIONS.DATASOURCE_CREATE, PERMISSIONS.DATASOURCE_UPDATE,
+    PERMISSIONS.SYNC_VIEW, PERMISSIONS.SYNC_CREATE, PERMISSIONS.SYNC_UPDATE, PERMISSIONS.SYNC_ENABLE, PERMISSIONS.SYNC_EXECUTE,
+    PERMISSIONS.ETL_VIEW, PERMISSIONS.ETL_CREATE, PERMISSIONS.ETL_EDIT, PERMISSIONS.ETL_RUN,
+    PERMISSIONS.RUNTIME_VIEW, PERMISSIONS.EXECUTION_VIEW,
+    PERMISSIONS.DASHBOARD_VIEW, PERMISSIONS.DASHBOARD_CREATE, PERMISSIONS.DASHBOARD_UPDATE,
+    PERMISSIONS.WORKSPACE_VIEW, PERMISSIONS.WORKSPACE_CREATE, PERMISSIONS.WORKSPACE_UPDATE,
+    PERMISSIONS.WORKSPACE_MANAGE_MEMBERS, PERMISSIONS.WORKSPACE_COMMENT, PERMISSIONS.WORKSPACE_ASSIGN_TASK, PERMISSIONS.WORKSPACE_SHARE_RESOURCE,
+  ],
+  viewer: [
+    PERMISSIONS.DATASOURCE_VIEW,
+    PERMISSIONS.SYNC_VIEW,
+    PERMISSIONS.ETL_VIEW,
+    PERMISSIONS.RUNTIME_VIEW,
+    PERMISSIONS.EXECUTION_VIEW,
+    PERMISSIONS.DASHBOARD_VIEW,
+    PERMISSIONS.WORKSPACE_VIEW, PERMISSIONS.WORKSPACE_COMMENT,
+  ],
+}
