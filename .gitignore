@@ -40,8 +40,9 @@ frontend/dist/
 Thumbs.db
 *~
 
-# Legacy / deprecated directories
+# Legacy / deprecated / derived directories
 data-platform/
+deploy/
 
 # Docker volumes (local testing)
 postgres_data/
