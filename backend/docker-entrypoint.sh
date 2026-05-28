@@ -4,7 +4,10 @@ set -e
 echo "[entrypoint] Running database migrations..."
 python manage.py migrate --noinput
 
-echo "[entrypoint] Creating admin user if needed..."
+echo "[entrypoint] Running collectstatic..."
+python manage.py collectstatic --noinput
+
+echo "[entrypoint] Checking admin user..."
 python create_admin.py
 
 echo "[entrypoint] Starting Gunicorn..."

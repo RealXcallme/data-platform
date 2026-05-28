@@ -3,8 +3,8 @@
 #   cp .env.example .env  # then edit SECRET_KEY, POSTGRES_PASSWORD, CORS_ALLOWED_ORIGINS
 #   docker compose -f docker-compose.production.yml up --build -d
 #   curl http://localhost/health/        # nginx health endpoint
-#   curl -X POST http://localhost/api/v1/auth/login/ -H 'Content-Type: application/json' \
-#        -d '{"username":"admin","password":"admin123"}'
+#   # 创建管理员（首次部署）:
+#   docker compose -f docker-compose.production.yml exec backend python manage.py createsuperuser
 
 services:
   db:
@@ -54,7 +54,6 @@ services:
     command: >
       sh -c "python manage.py migrate --noinput &&
              python manage.py collectstatic --noinput &&
-             python create_admin.py &&
              gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 2 --timeout 120 --access-logfile - --error-logfile -"
     depends_on:
       db:
