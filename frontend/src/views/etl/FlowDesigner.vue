@@ -55,9 +55,11 @@ const validating = ref(false)
 const running = ref(false)
 const serverUpdatedAt = ref(null)
 
+const isValidFlow = computed(() => Number.isFinite(flowId))
+
 const auth = useAuthStore()
 const { hasPermission } = auth
-const isReadonly = computed(() => !hasPermission(PERMISSIONS.ETL_EDIT))
+const isReadonly = computed(() => !isValidFlow.value || !hasPermission(PERMISSIONS.ETL_EDIT))
 
 // 自动保存（readonly 时停用）
 const autoSaveResult = isReadonly.value
