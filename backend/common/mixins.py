@@ -30,6 +30,11 @@ class PermissionMixin:
         return self.permission_required
 
     def dispatch(self, request, *args, **kwargs):
+        if not request.user or not request.user.is_authenticated:
+            return JsonResponse(
+                {'code': 401, 'message': '身份认证凭据未提供。'},
+                status=401,
+            )
         perm = self.get_permission_required(request.method)
         if perm is not None:
             if isinstance(perm, list):
@@ -38,7 +43,7 @@ class PermissionMixin:
                 allowed = has_permission(request, perm)
             if not allowed:
                 return JsonResponse(
-                    {'code': 403, 'message': 'Permission denied'},
+                    {'code': 403, 'message': '无权限访问此资源'},
                     status=403,
                 )
         return super().dispatch(request, *args, **kwargs)
